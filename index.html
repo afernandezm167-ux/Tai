@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263a31">
+  <meta name="description" content="Mesa de estudio TAI. Temario contrastado con el BOE, tests, flashcards, simulacros y casos prácticos.">
+  <title>Mesa TAI · Estudio y práctica</title>
+  <link rel="stylesheet" href="assets/estilo.css">
+  <script defer src="assets/temario.js"></script>
+  <script defer src="assets/contenido.js"></script>
+  <script defer src="assets/temario-ampliado.js"></script>
+  <script defer src="assets/repaso.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#mesa"><span class="brand-mark" aria-hidden="true">▣</span><span>Mesa TAI<small>Cuaderno de oposición</small></span></a>
+      <nav aria-label="Secciones">
+        <a href="#mesa"><i aria-hidden="true">⌂</i> Mi mesa</a>
+        <a href="#temario"><i aria-hidden="true">▤</i> Temario</a>
+        <a href="#test"><i aria-hidden="true">☷</i> Tests</a>
+        <a href="#tarjetas"><i aria-hidden="true">◇</i> Flashcards</a>
+        <a href="#simulacros"><i aria-hidden="true">◴</i> Simulacros</a>
+        <a href="#supuestos"><i aria-hidden="true">▧</i> Supuestos</a>
+        <a href="#fuentes"><i aria-hidden="true">↗</i> Fuentes</a>
+      </nav>
+      <div class="side-footer"><span></span> TAI · AGE · Ingreso libre</div>
+    </aside>
+    <div class="workspace">
+      <header class="windowbar">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="location-title">Mi mesa</span>
+        <button id="backup-button" class="quiet" type="button">Copia de progreso</button>
+      </header>
+      <main id="contenido" tabindex="-1"><noscript>Activa JavaScript para usar la mesa de estudio.</noscript></main>
+      <footer class="footer"><span>Mesa TAI</span><a href="#fuentes">Programa y fuentes</a><span>Progreso guardado en este navegador</span></footer>
+    </div>
+  </div>
+  <dialog id="backup-dialog" aria-labelledby="backup-title">
+    <form method="dialog"><button class="quiet close" value="close">Cerrar</button></form>
+    <h2 id="backup-title">Copia de progreso</h2>
+    <p>Exporta tus notas, temas, tarjetas, tareas e intentos. Al importar se sustituye el progreso de este navegador.</p>
+    <div class="actions"><button id="export-button" type="button">Descargar JSON</button><label class="button secondary" for="import-file">Importar JSON</label><input id="import-file" class="visually-hidden" type="file" accept=".json,application/json"></div>
+    <p id="backup-message" role="status"></p>
+  </dialog>
+</body>
+</html>
