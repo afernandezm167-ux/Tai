@@ -1,6 +1,6 @@
 # Mesa TAI
 
-Mesa de estudio para Técnicos Auxiliares de Informática de la Administración del Estado (TAI, ingreso libre). Interfaz Retro Lo-Fi en verde oscuro apagado y amarillo pastel.
+Mesa de estudio para Técnicos Auxiliares de Informática de la Administración del Estado (TAI, ingreso libre). Interfaz de cuaderno con fondo c?lido y acentos en azul tinta.
 
 ## Abrir en GitHub Pages
 

@@ -16,7 +16,7 @@ const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;",
 const external = (url, label) => !String(url).startsWith("https://") ? esc(label) : '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(label) + '</a>';
 const button = (label, action, attrs = "") => '<button type="button" data-do="' + action + '" ' + attrs + '>' + label + '</button>';
 const heading = (title, text = "") => '<header class="heading"><h1>' + title + '</h1>' + (text ? '<p class="subtle">' + text + '</p>' : '') + '</header>';
-const panel = (title, html, cls = "") => '<section class="panel ' + cls + '"><h2 class="panelbar">' + title + '<span aria-hidden="true">–</span></h2>' + html + '</section>';
+const panel = (title, html, cls = "") => '<section class="panel ' + cls + '"><h2 class="panelbar">' + title + '</h2>' + html + '</section>';
 const topicBadge = id => id ? '<span class="badge">' + esc(id) + ' · ' + esc(topicName(id)) + '</span>' : "";
 const scores = new Intl.NumberFormat("es-ES", {minimumFractionDigits:2,maximumFractionDigits:2});
 const defaultProgress = () => ({
@@ -125,11 +125,11 @@ function desk() {
     const count = group.filter(t=>progress.topics[t.id]).length;
     return '<a class="progress-item" href="#temario/bloque-'+id+'"><strong>Bloque '+id+'</strong><span>'+title+'</span><progress max="'+group.length+'" value="'+count+'" aria-label="Progreso del bloque '+id+'"></progress><small>'+count+' / '+group.length+' temas</small></a>';
   }).join("");
-  const hero = '<section class="hero panel"><span class="badge pastel">Anexo V · Convocatoria 2026</span><h1>Tu mesa de estudio</h1><p>Prepara TAI a tu ritmo. Consulta el programa, practica por temas y mide cómo vas con el formato de examen.</p><div class="actions"><a class="button" href="#test">Preparar un test</a><a class="button secondary" href="#temario">Abrir el temario</a></div></section>';
+  const hero = '<section class="hero panel"><p class="edition">Convocatoria 2026</p><h1>Tu mesa de estudio</h1><p>Temario y práctica para la oposición de Técnicos Auxiliares de Informática.</p><div class="actions"><a class="button" href="#test">Preparar un test</a><a class="button secondary" href="#temario">Abrir el temario</a></div></section>';
   const plan = '<p>Si eliges Desarrollo para el práctico, practica SQL, programación y arquitectura con los casos II + III. Mantén un repaso corto y regular de redes y sistemas para la parte teórica.</p><div class="actions"><a class="button secondary" href="#temario/bloque-IV">Repasar redes y sistemas</a><a class="button secondary" href="#supuestos">Ver supuestos</a></div>';
   const clock = '<div class="inset"><div class="clock" id="pomo-clock" role="timer">25:00</div><p id="pomo-mode"></p><div class="actions">'+button("Empezar","pomo-toggle",'id="pomo-toggle"')+button("Reiniciar","pomo-reset",'class="quiet"')+button("Cambiar modo","pomo-mode",'class="quiet"')+'</div></div>';
   const note = '<textarea id="desk-note" aria-label="Notas rápidas" maxlength="20000" placeholder="Anota una duda o el próximo repaso…">'+esc(progress.note)+'</textarea>';
-  return '<div class="dashboard grid"><div class="stack">'+hero+panel("Progreso del temario",'<div class="inset"><p><strong>'+complete+' de '+topics.length+'</strong> temas repasados</p><div class="progress-grid">'+summary+'</div></div>')+panel("Preparación del examen",'<div class="inset">'+plan+'</div>')+panel("Últimos intentos",'<div class="inset">'+continueButton()+historyHTML()+'</div>')+'</div><div class="stack">'+panel("Pomodoro",clock,"timer-panel")+panel("Tareas",taskList())+panel("Notas rápidas",note,"note")+'</div></div>';
+  return hero+'<div class="dashboard grid"><div class="stack">'+panel("Progreso del temario",'<div class="inset"><p class="progress-total"><strong>'+complete+' de '+topics.length+'</strong> temas repasados</p><div class="progress-grid">'+summary+'</div></div>')+panel("Preparación del examen",'<div class="inset">'+plan+'</div>')+panel("Últimos intentos",'<div class="inset">'+continueButton()+historyHTML()+'</div>')+'</div><div class="stack">'+panel("Pomodoro",clock,"timer-panel")+panel("Tareas",taskList())+panel("Notas rápidas",note,"note")+'</div></div>';
 }
 function historyHTML() {
   if(!progress.history.length)return '<p class="subtle">Tus ejercicios corregidos aparecerán aquí.</p>';
