@@ -61,7 +61,7 @@
   --shadow: 5px 5px 0 #111111;
 }
 
-html { scroll-padding-top: 6rem; }
+html { scroll-padding-top: 1rem; }
 body { background: var(--nb-bg); color: var(--nb-ink); font-family: var(--body); font-size: 16px; }
 ::selection { background: var(--nb-yellow); color: #111; }
 :focus-visible { outline: 3px solid var(--nb-focus); outline-offset: 3px; }
@@ -78,9 +78,7 @@ h3 { font-family: var(--head); font-weight: 800; }
 /* Cabecera superior en lugar de la barra lateral */
 .shell { display: block; }
 .sidebar {
-  position: sticky;
-  top: .75rem;
-  z-index: 20;
+  position: static;
   height: auto;
   flex-direction: row;
   flex-wrap: wrap;
