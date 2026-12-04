@@ -254,12 +254,12 @@ function testView() {
   return heading("Tests","Configura una selección por bloque, tema, origen y cantidad, o elige una de las baterías del temario.")+
   '<form class="panel inset" id="test-form"><div class="filters">'+selectField("test-block","Bloque",blockEntries,filter.block)+
   selectField("test-topic","Tema",themeEntries(filter.block),filter.topic)+
-  selectField("test-origin","Origen",[["","Mixto"],["temario","Mis apuntes"],["original","Práctica original"],["official","Exámenes anteriores · cuadernillo"]],filter.origin)+
+  selectField("test-origin","Origen",[["","Mixto"],["temario","Mis apuntes"],["original","Práctica original"],["official","Exámenes anteriores · INAP"]],filter.origin)+
   '<label class="field">Preguntas<input id="test-count" type="number" step="1" min="1" max="'+Math.max(1,pool.length)+'" required value="'+count+'"></label></div>'+
   (picked?'<p class="results-note"><strong>Batería seleccionada</strong> · '+esc(picked.title)+' '+button("Quitar selección","clear-batch",'class="quiet"')+'</p>':"")+
   bankMessage()+'<p class="results-note" aria-live="polite">'+(bankStatus==="ready"?pool.length+" preguntas disponibles con esos filtros.":"")+'</p>'+
   '<div class="actions"><button type="submit" '+(pool.length?"":"disabled")+'>Empezar test</button>'+continueButton()+'</div></form>'+
-  '<p class="subtle results-note">En las preguntas de tus apuntes, la corrección indica la página de origen y si usa la plantilla original. Las referencias de exámenes anteriores conservan sus letras y se leen en el cuadernillo enlazado.</p>'+testCatalog();
+  '<p class="subtle results-note">En las preguntas de tus apuntes, la corrección indica la página de origen y si usa la plantilla original. Las preguntas de exámenes anteriores del INAP incluyen el enunciado y las opciones completas.</p>'+testCatalog();
 }
 function studyQuestionSource(q) {
   if(q.type!=="temario"||!q.origin)return "";
@@ -287,7 +287,7 @@ function cardsView() {
   return heading("Flashcards",flashCards.length+" tarjetas de los 34 temas. Puedes ver la colección o practicar con repaso espaciado.")+'<div class="panel inset"><div class="filters">'+selectField("flash-block","Bloque",blockEntries,flash.block)+selectField("flash-topic","Tema",themeEntries(flash.block),flash.topic)+'<label><input id="flash-due" type="checkbox" '+(flash.due?"checked":"")+'> Solo pendientes</label></div><p class="results-note">'+pending.length+' pendientes de '+scope.length+' tarjetas</p>'+switchView+(flash.view==="catalogue"?catalogue:content)+'</div>';
 }
 function mockView() {
-  const templates=[["a","Simulacro Taller","80 de teoría y un supuesto de becas o red de bibliotecas."],["b","Simulacro Oficina","80 de teoría y un supuesto de inventario o continuidad."],["mix","Simulacro mixto","Teoría original y referencias INAP. Requiere abrir el cuadernillo en las preguntas oficiales."],["past","Simulacro 2024 + 2023","Cuadernillo de 2024 y dos supuestos híbridos con preguntas de 2023."]];
+  const templates=[["a","Simulacro Taller","80 de teoría y un supuesto de becas o red de bibliotecas."],["b","Simulacro Oficina","80 de teoría y un supuesto de inventario o continuidad."],["mix","Simulacro mixto","Teoría original y preguntas oficiales del INAP."],["past","Simulacro 2024 + 2023","Cuadernillo de 2024 y dos supuestos híbridos con preguntas de 2023."]];
   return heading("Simulacros","120 minutos compartidos entre 80 preguntas teóricas y 20 de un único supuesto. El resultado muestra la puntuación directa de cada parte.")+bankMessage()+continueButton()+
     '<div class="list">'+templates.map(([id,title,desc])=>{
       const choices = id==="past"?past.cases:id==="a"?[cases[0],cases[2]]:[cases[1],cases[3]];
@@ -389,8 +389,8 @@ function sessionView() {
   const question='<div class="exercise-head"><p>'+status+'</p><p class="mono">'+Object.keys(s.answers).length+' / '+s.questions.length+' contestadas</p></div>'+
     (q.section==="Supuesto"&&s.scenario?'<details class="case-story" '+(sectionNumber===1?"open":"")+'><summary>Enunciado del supuesto</summary><p>'+esc(s.scenario)+'</p></details>':"")+
     '<h2 class="question" id="question-title" tabindex="-1">'+esc(q.prompt)+'</h2>'+
-    (q.type==="official"?officialLinks(q):studyQuestionSource(q))+
-    '<div class="option-list" role="group" aria-labelledby="question-title">'+q.options.map((text,i)=>'<label class="option"><input type="radio" name="answer" value="'+i+'" '+(s.answers[s.index]===i?"checked":"")+'><b>'+"ABCD"[i]+'</b>'+(q.type==="official"?"":"<span>"+esc(text)+"</span>")+'</label>').join("")+'</div>'+
+    (q.type==="official"?"":studyQuestionSource(q))+
+    '<div class="option-list" role="group" aria-labelledby="question-title">'+q.options.map((text,i)=>'<label class="option"><input type="radio" name="answer" value="'+i+'" '+(s.answers[s.index]===i?"checked":"")+'><b>'+"ABCD"[i]+'</b>'+"<span>"+esc(text)+"</span>"+'</label>').join("")+'</div>'+
     '<div class="actions">'+button("Anterior","prev-question",'class="secondary" '+(s.index===0?"disabled":""))+button("Siguiente","next-question",(s.index===s.questions.length-1?"disabled":""))+button("Dejar en blanco","blank",'class="quiet"')+button(s.flags[s.index]?"Quitar marca":"Marcar para revisar","flag",'class="quiet" aria-pressed="'+!!s.flags[s.index]+'"')+'</div>';
   return heading(title,(s.ends?'<span class="mono" id="session-clock" role="timer"></span> · ':"")+'Pregunta '+(s.index+1)+' de '+s.questions.length)+
     '<div class="panel inset">'+question+'</div><div class="qnum" aria-label="Ir a una pregunta">'+positions+'</div><div class="actions topic-tools">'+button("Entregar práctica","finish")+'<a class="button secondary" href="#mesa">Guardar y salir</a></div>'+
@@ -403,7 +403,7 @@ function resultView(s) {
     const info=getCount(questions.filter(q=>q.section===name),s.answers);
     return '<section class="panel inset"><h2>'+name+'</h2><div class="metric-layout">'+[[info.correct,"Aciertos"],[info.wrong,"Errores"],[info.blank,"Blancos"],[scores.format(info.net),"Puntuación directa"]].map(([n,label])=>'<div class="metric"><strong>'+n+'</strong>'+label+'</div>').join("")+'</div></section>';
   }).join("");
-  const answerKey=(q,i)=>"ABCD"[i]+(q.type==="official"?"":" · "+esc(q.options[i]));
+  const answerKey=(q,i)=>"ABCD"[i]+" · "+esc(q.options[i]);
   const review=questions.map((q,i)=>{
     const choice=s.answers[i];
     const verdict=choice===undefined?"En blanco":choice===q.answer?"Acierto":"Error";
