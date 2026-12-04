@@ -94,6 +94,7 @@
     function para(t, cls) { flushList(); out.push("<p" + (cls ? ' class="' + cls + '"' : "") + ">" + lead(t) + "</p>"); }
     function addItem(t, ordered, start, sub) {
       const html = lead(t), cls = hl(t).trim();
+      if (!ordered && list && list.ordered && list.items.length) { list.items[list.items.length - 1].subs.push({ html, cls: hl(t).trim() }); return; }
       if (sub && list && !list.ordered && list.items.length) { list.items[list.items.length - 1].subs.push({ html, cls }); return; }
       if (list && list.ordered !== ordered) flushList();
       if (!list) list = { items: [], ordered, start };
