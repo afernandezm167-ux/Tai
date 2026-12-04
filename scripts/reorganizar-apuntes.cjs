@@ -149,7 +149,7 @@ function pickMain(ev, tocSet, tocTitles) {
 
 function romanAccept(ev) {
   const acc = [];
-  for (const e of ev) acc.push(e);
+  for (const e of ev) if (e.n === "I") acc.push(e);
   return acc;
 }
 
@@ -182,16 +182,29 @@ function buildSections(doc, id) {
   });
 
   const sections = [];
-  const starts = acc.map(e => e.i);
-  const bounds = [0, ...starts.filter(s => s > 0)];
+  // En los temas con romanos, el título «n. …» que precede al «I.» abre el punto.
+  const starts = acc.map(e => {
+    if (mode !== "roman" || e.i === 0) return e.i;
+    const c = cls[e.i - 1];
+    return c && c.type === "heading" && !c.roman && c.depth === 1 ? e.i - 1 : e.i;
+  });
+  const bounds = mode === "roman" ? [0, ...starts.slice(1)] : [0, ...starts.filter(s => s > 0)];
   const uniq = [...new Set(bounds)];
   for (let b = 0; b < uniq.length; b++) {
     const from = uniq[b], to = b + 1 < uniq.length ? uniq[b + 1] : units.length;
     const chunk = units.slice(from, to).filter((u, k) => !dropped.has(from + k));
     if (!chunk.length) continue;
-    const ev0 = acc.find(e => e.i === from);
+    const ev0 = mode === "roman" ? acc.find(e => e.i >= from && e.i < to) : acc.find(e => e.i === from);
     let label;
-    if (ev0) {
+    if (mode === "roman" && ev0) {
+      // Cada documento del tema (los romanos reinician en «I.») es un punto; se numera por orden.
+      const head = chunk.length ? F.classify(chunk[0].text.replace(/\s+/g, " ")) : null;
+      const t = head && head.type === "heading" && !head.roman && head.depth === 1 ? head.title : ev0.title;
+      const letters = t.replace(/[^A-Za-zÁÉÍÓÚÑáéíóúñ]/g, "");
+      const upperRatio = letters ? letters.replace(/[^A-ZÁÉÍÓÚÑ]/g, "").length / letters.length : 0;
+      const low = upperRatio > 0.6 ? t.charAt(0) + t.slice(1).toLowerCase() : t;
+      label = (sections.length + 1) + ". " + shorten(low);
+    } else if (ev0) {
       const t = mode === "roman" ? ev0.title : (ev0.depth === 1 ? ev0.title : titles.get(ev0.n) || ev0.title);
       label = (mode === "roman" ? ev0.n + ". " : ev0.n + ". ") + shorten(t);
     } else if (mode === "num" && acc.length && acc[0].n >= 2 && tocTitles.has(1) && b === 0) label = "1. " + shorten(tocTitles.get(1));

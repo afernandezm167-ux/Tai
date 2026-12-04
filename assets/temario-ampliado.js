@@ -409,7 +409,7 @@ globalThis.TAI_EXPANDED = {
     "I.1": {
       "id": "I.1",
       "originalPages": 51,
-      "readingPages": 14,
+      "readingPages": 4,
       "figures": 0,
       "notes": [
         [
@@ -422,7 +422,7 @@ globalThis.TAI_EXPANDED = {
     "I.2": {
       "id": "I.2",
       "originalPages": 21,
-      "readingPages": 17,
+      "readingPages": 5,
       "figures": 0,
       "notes": [
         [

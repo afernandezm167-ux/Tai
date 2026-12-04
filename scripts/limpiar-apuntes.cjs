@@ -45,7 +45,11 @@ const formed = new Set();
 const stats = { kern: 0, punct: 0, parens: 0, tree: 0 };
 const kernSamples = new Map();
 
+// Casos sueltos que la regla general no puede decidir por sí sola.
+const FIXED = [["DA TOS", "DATOS"], ["A TRIBUCIONES", "ATRIBUCIONES"], ["INICIA TIV A", "INICIATIVA"], ["LEGISLA TIV A", "LEGISLATIVA"], ["LEGISLA TIV", "LEGISLATIV"], ["INICIA TIVA", "INICIATIVA"], ["LEGISLATIV A", "LEGISLATIVA"]];
+
 function joinKern(text) {
+  for (const [from, to] of FIXED) text = text.split(from).join(to);
   const re = new RegExp(`(?<![${WORDCH}])([${LETTERS}]+) ([${LETTERS}]+)(?![${WORDCH}])`, "g");
   for (let pass = 0; pass < 6; pass++) {
     let changed = false;
