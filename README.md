@@ -51,3 +51,7 @@ El comando comprueba cobertura, preguntas, claves, referencias y tamaño de los 
 ## Tema visual
 
 `assets/tema.css` aplica el estilo neobrutalista («E» del lienzo «Mesa TAI — rediseños»): cabecera superior, bordes negros, sombras duras y colores planos, con Archivo e Inter locales (`assets/fonts`). Los apuntes largos mantienen Literata. Para volver al aspecto anterior, quita el `<link>` de `tema.css` en `index.html`.
+
+## Lectura por puntos
+
+La teoría de cada tema se lee por puntos, no por páginas del PDF: cada página de la lectura es un punto completo con sus subapartados (1, 1.1, 1.2…; en I.1 e I.2, cada apartado en romanos). Cada punto indica las páginas del PDF que cubre. `node scripts/reorganizar-apuntes.cjs --dry` muestra el índice resultante sin escribir nada; después de aplicarlo, ejecuta `node scripts/preparar-local.cjs`. Los temas que reúnen varios documentos reinician la numeración, y esos reinicios aparecen como puntos separados.

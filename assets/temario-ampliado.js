@@ -409,7 +409,7 @@ globalThis.TAI_EXPANDED = {
     "I.1": {
       "id": "I.1",
       "originalPages": 51,
-      "readingPages": 10,
+      "readingPages": 14,
       "figures": 0,
       "notes": [
         [
@@ -435,7 +435,7 @@ globalThis.TAI_EXPANDED = {
     "I.3": {
       "id": "I.3",
       "originalPages": 17,
-      "readingPages": 12,
+      "readingPages": 15,
       "figures": 0,
       "notes": [
         [
@@ -448,7 +448,7 @@ globalThis.TAI_EXPANDED = {
     "I.4": {
       "id": "I.4",
       "originalPages": 127,
-      "readingPages": 77,
+      "readingPages": 27,
       "figures": 0,
       "notes": [
         [
@@ -461,7 +461,7 @@ globalThis.TAI_EXPANDED = {
     "I.5": {
       "id": "I.5",
       "originalPages": 144,
-      "readingPages": 59,
+      "readingPages": 3,
       "figures": 0,
       "notes": [
         [
@@ -479,7 +479,7 @@ globalThis.TAI_EXPANDED = {
     "I.6": {
       "id": "I.6",
       "originalPages": 147,
-      "readingPages": 77,
+      "readingPages": 5,
       "figures": 0,
       "notes": [
         [
@@ -492,7 +492,7 @@ globalThis.TAI_EXPANDED = {
     "I.7": {
       "id": "I.7",
       "originalPages": 133,
-      "readingPages": 124,
+      "readingPages": 11,
       "figures": 0,
       "notes": [
         [
@@ -510,7 +510,7 @@ globalThis.TAI_EXPANDED = {
     "I.8": {
       "id": "I.8",
       "originalPages": 34,
-      "readingPages": 26,
+      "readingPages": 13,
       "figures": 0,
       "notes": [
         [
@@ -523,7 +523,7 @@ globalThis.TAI_EXPANDED = {
     "I.9": {
       "id": "I.9",
       "originalPages": 29,
-      "readingPages": 21,
+      "readingPages": 13,
       "figures": 0,
       "notes": [
         [
@@ -536,7 +536,7 @@ globalThis.TAI_EXPANDED = {
     "II.1": {
       "id": "II.1",
       "originalPages": 54,
-      "readingPages": 45,
+      "readingPages": 11,
       "figures": 0,
       "notes": [
         [
@@ -549,7 +549,7 @@ globalThis.TAI_EXPANDED = {
     "II.2": {
       "id": "II.2",
       "originalPages": 88,
-      "readingPages": 76,
+      "readingPages": 6,
       "figures": 0,
       "notes": [
         [
@@ -562,28 +562,28 @@ globalThis.TAI_EXPANDED = {
     "II.3": {
       "id": "II.3",
       "originalPages": 199,
-      "readingPages": 193,
+      "readingPages": 9,
       "figures": 4,
       "notes": []
     },
     "II.4": {
       "id": "II.4",
       "originalPages": 181,
-      "readingPages": 178,
+      "readingPages": 9,
       "figures": 0,
       "notes": []
     },
     "II.5": {
       "id": "II.5",
       "originalPages": 36,
-      "readingPages": 28,
+      "readingPages": 17,
       "figures": 0,
       "notes": []
     },
     "II.6": {
       "id": "II.6",
       "originalPages": 35,
-      "readingPages": 28,
+      "readingPages": 17,
       "figures": 0,
       "notes": [
         [
@@ -596,14 +596,14 @@ globalThis.TAI_EXPANDED = {
     "III.1": {
       "id": "III.1",
       "originalPages": 144,
-      "readingPages": 70,
+      "readingPages": 10,
       "figures": 0,
       "notes": []
     },
     "III.2": {
       "id": "III.2",
       "originalPages": 154,
-      "readingPages": 74,
+      "readingPages": 9,
       "figures": 0,
       "notes": [
         [
@@ -616,7 +616,7 @@ globalThis.TAI_EXPANDED = {
     "III.3": {
       "id": "III.3",
       "originalPages": 177,
-      "readingPages": 139,
+      "readingPages": 8,
       "figures": 0,
       "notes": [
         [
@@ -629,28 +629,28 @@ globalThis.TAI_EXPANDED = {
     "III.4": {
       "id": "III.4",
       "originalPages": 201,
-      "readingPages": 162,
+      "readingPages": 7,
       "figures": 0,
       "notes": []
     },
     "III.5": {
       "id": "III.5",
       "originalPages": 172,
-      "readingPages": 154,
+      "readingPages": 6,
       "figures": 16,
       "notes": []
     },
     "III.6": {
       "id": "III.6",
       "originalPages": 137,
-      "readingPages": 120,
+      "readingPages": 5,
       "figures": 14,
       "notes": []
     },
     "III.7": {
       "id": "III.7",
       "originalPages": 142,
-      "readingPages": 127,
+      "readingPages": 11,
       "figures": 0,
       "notes": [
         [
@@ -663,42 +663,42 @@ globalThis.TAI_EXPANDED = {
     "III.8": {
       "id": "III.8",
       "originalPages": 100,
-      "readingPages": 98,
+      "readingPages": 6,
       "figures": 0,
       "notes": []
     },
     "III.9": {
       "id": "III.9",
       "originalPages": 105,
-      "readingPages": 103,
+      "readingPages": 6,
       "figures": 0,
       "notes": []
     },
     "I.8-ENS": {
       "id": "I.8-ENS",
       "originalPages": 50,
-      "readingPages": 35,
+      "readingPages": 5,
       "figures": 13,
       "notes": []
     },
     "IV.1": {
       "id": "IV.1",
       "originalPages": 105,
-      "readingPages": 29,
+      "readingPages": 3,
       "figures": 0,
       "notes": []
     },
     "IV.2": {
       "id": "IV.2",
       "originalPages": 188,
-      "readingPages": 150,
+      "readingPages": 7,
       "figures": 0,
       "notes": []
     },
     "IV.3": {
       "id": "IV.3",
       "originalPages": 160,
-      "readingPages": 158,
+      "readingPages": 9,
       "figures": 0,
       "notes": [
         [
@@ -711,49 +711,49 @@ globalThis.TAI_EXPANDED = {
     "IV.4": {
       "id": "IV.4",
       "originalPages": 180,
-      "readingPages": 178,
+      "readingPages": 4,
       "figures": 0,
       "notes": []
     },
     "IV.5": {
       "id": "IV.5",
       "originalPages": 61,
-      "readingPages": 57,
+      "readingPages": 10,
       "figures": 0,
       "notes": []
     },
     "IV.6": {
       "id": "IV.6",
       "originalPages": 35,
-      "readingPages": 27,
+      "readingPages": 16,
       "figures": 0,
       "notes": []
     },
     "IV.7": {
       "id": "IV.7",
       "originalPages": 35,
-      "readingPages": 27,
+      "readingPages": 14,
       "figures": 0,
       "notes": []
     },
     "IV.8": {
       "id": "IV.8",
       "originalPages": 32,
-      "readingPages": 25,
+      "readingPages": 13,
       "figures": 0,
       "notes": []
     },
     "IV.9": {
       "id": "IV.9",
       "originalPages": 32,
-      "readingPages": 25,
+      "readingPages": 15,
       "figures": 0,
       "notes": []
     },
     "IV.10": {
       "id": "IV.10",
       "originalPages": 30,
-      "readingPages": 22,
+      "readingPages": 16,
       "figures": 0,
       "notes": []
     }

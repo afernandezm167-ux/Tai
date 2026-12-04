@@ -173,7 +173,24 @@
     return out.join("");
   }
 
-  const api = { render, splitTitle };
+  // Clasifica un párrafo con la misma lógica que render(): título numerado, elemento de lista, etc.
+  function classify(text) {
+    const t = text.trim();
+    if (BULLET.test(t)) return { type: "bullet" };
+    const m = t.match(NUM), roman = !m ? t.match(ROMAN) : null;
+    if (!m && !roman) return { type: "other" };
+    const num = (m || roman)[1];
+    const rest = t.slice((m || roman)[0].length);
+    const depth = m ? num.split(".").length : 1;
+    const hasColon = !roman && depth === 1 && /^[^.]{1,70}:\s/.test(rest);
+    const short = t.length <= 100 && !/[.:;,?!]$/.test(t);
+    if (short && !(depth === 1 && m && /^[a-záéíóúñ]/.test(rest))) return { type: "heading", roman: !!roman, num, depth, title: rest };
+    const sp = splitTitle(rest);
+    if (sp && !hasColon && (depth >= 2 || roman || capRatio(sp[0]) >= 0.5)) return { type: "heading", roman: !!roman, num, depth, title: sp[0] };
+    return { type: m && depth === 1 ? "item" : "para" };
+  }
+
+  const api = { render, splitTitle, classify };
   root.TAI_FORMAT = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

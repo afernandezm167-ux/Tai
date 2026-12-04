@@ -202,14 +202,17 @@ function readingHTML(id) {
   if(!reading.length)return '<div '+attr+'><p>Consulta el resumen de este tema.</p></div>';
   const selected=lessonChoice[id]??0;
   const chapter=reading[selected]||reading[0];
-  const opts=reading.map(({page,label},i)=>[String(i),"Apartado "+(i+1)+" · pág. "+page+(label?" · "+label:"")]);
-  return '<div '+attr+'><div class="filters">'+selectField("lesson-choice-"+id,"Ir a un apartado",opts,String(selected))+
+  const opts=reading.map(({label},i)=>[String(i),label||("Punto "+(i+1))]);
+  return '<div '+attr+'><div class="filters">'+selectField("lesson-choice-"+id,"Ir a un punto del tema",opts,String(selected))+
     '<label class="field grow">Buscar en el tema<input type="search" data-lesson-search="'+id+'" value="'+esc(lessonQuery[id]||"")+'" placeholder="Por ejemplo, garantías o clasificación"></label></div>'+
     '<div data-lesson-results="'+id+'" class="reading-results">'+lessonResults(id)+'</div><div class="lesson-page" data-lesson-page="'+id+'">'+
-    '<div class="exercise-head"><p class="badge">Página de origen '+chapter.page+' · Apartado '+(selected+1)+' de '+reading.length+'</p>'+
+    '<div class="exercise-head"><p class="badge">Punto '+(selected+1)+' de '+reading.length+' · '+pagesText(chapter)+' del PDF</p>'+
     '<div class="actions">'+button("Anterior","read-prev",'class="secondary" data-id="'+id+'" '+(selected<1?"disabled":""))+
     button("Siguiente","read-next",'class="secondary" data-id="'+id+'" '+(selected===reading.length-1?"disabled":""))+'</div></div>'+
     '<div class="prose reading-text">'+readingTextHTML(chapter.text)+'</div></div></div>';
+}
+function pagesText(c) {
+  return c.pageEnd&&c.pageEnd!==c.page?"págs. "+c.page+"–"+c.pageEnd:"pág. "+c.page;
 }
 function readingTextHTML(text) {
   try { return TAI_FORMAT.render(text, esc); }
@@ -219,8 +222,8 @@ function lessonResults(id){
   const q=normalize(lessonQuery[id]||"");
   if(q.length<2)return "";
   const matches=lessons.get(id).reading.map((p,i)=>({...p,i})).filter(p=>normalize(p.text).includes(q));
-  return '<p role="status">'+matches.length+' apartados coinciden'+(matches.length>15?" · Mostrando los primeros 15":"")+'</p>'+
-    (matches.length?'<div class="actions">'+matches.slice(0,15).map(p=>button("Pág. "+p.page,"read-jump",'class="secondary" data-id="'+id+'" data-index="'+p.i+'"')).join("")+'</div>':"");
+  return '<p role="status">'+matches.length+' puntos coinciden'+(matches.length>15?" · Mostrando los primeros 15":"")+'</p>'+
+    (matches.length?'<div class="actions">'+matches.slice(0,15).map(p=>button(p.label||("Punto "+(p.i+1)),"read-jump",'class="secondary" data-id="'+id+'" data-index="'+p.i+'"')).join("")+'</div>':"");
 }
 function refreshReading(id,focusContent=false){
   const panel=document.querySelector('[data-reading="'+id+'"]');
