@@ -1,0 +1,205 @@
+{
+  "id": "III.2",
+  "source": "b3_2 - Lenguajes de programación.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Lenguajes de programación4",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Concepto y clasificación",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "text": "1.2. Evolución y generaciones",
+      "page": 6
+    },
+    {
+      "level": 1,
+      "text": "1.3. Traducción del código",
+      "page": 8
+    },
+    {
+      "level": 1,
+      "text": "1.4. Paradigmas de programación",
+      "page": 10
+    },
+    {
+      "level": 0,
+      "text": "2. Representación de tipos de datos14",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Tipos de datos simples (Primitivos)",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "text": "2.2. Tipos de datos compuestos",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "text": "2.3. Representación interna",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "text": "2.4. Gestión de tipos",
+      "page": 20
+    },
+    {
+      "level": 0,
+      "text": "3. Operadores y expresiones23",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. Tipos de operadores",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "text": "3.2. Reglas de evaluación: Precedencia y asociatividad de operadores",
+      "page": 25
+    },
+    {
+      "level": 0,
+      "text": "4. Control de flujo: intrucciones condicionales28",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. Estructuras de selección",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "text": "4.2. Lógica anidada",
+      "page": 30
+    },
+    {
+      "level": 0,
+      "text": "5. Control de flujo: bucles y recursividad33",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "5.1. Estructuras iterativas: Funcionamiento de los bucles while, do-while y for",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "text": "5.2. Control de iteración",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "text": "5.3. Recursividad",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "text": "5.4. Análisis de algoritmos",
+      "page": 39
+    },
+    {
+      "level": 0,
+      "text": "6. Programación modular: procedimientos y funciones42",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "6.1. Definición de subprogramas: Diferencias entre funciones y procedimientos",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "text": "6.2. Gestión de parámetros",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "text": "6.3. Visibilidad y memoria: Ámbito, variables estáticas y gestión de memoria",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "text": "6.4. Diseño modular: Principios de cohesión y acoplamiento",
+      "page": 48
+    },
+    {
+      "level": 0,
+      "text": "7. Extructuras de datos avanzadas (vectores y registros)52",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "7.1. Vectores (Arrays)",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "text": "7.2. Registros (Structs)",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "text": "7.3. Otras estructuras lineales y no lineales",
+      "page": 56
+    },
+    {
+      "level": 0,
+      "text": "8. Estructura y ciclo de vida de un programa59",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "8.1. Fases del desarrollo",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "text": "8.2. Mantenimiento del software",
+      "page": 62
+    },
+    {
+      "level": 1,
+      "text": "8.3. Calidad y pruebas",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "text": "8.4. Documentación y errores",
+      "page": 66
+    },
+    {
+      "level": 0,
+      "text": "9. Algoritmia y representación70",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "9.1. Herramientas de diseño: Pseudocódigo y diagramas de flujo",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "text": "9.2. Algoritmos fundamentales",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "text": "9.3. Estrategias algorítmicas: Algoritmos de tipo “divide y vencerás” y voraces (Greedy) .74 Anexo I: Preguntas de examen.78",
+      "page": null
+    }
+  ]
+}

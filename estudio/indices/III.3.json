@@ -1,0 +1,291 @@
+{
+  "id": "III.3",
+  "source": "b3_3 - SQL. Procedimientos. Triggers.pdf",
+  "levels": [
+    57,
+    73,
+    98
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción a los lenguajes de bases de datos4",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Concepto y arquitectura: El lenguaje como interfaz con el SGBD",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "text": "1.2. Evolución histórica: De los sistemas jerárquicos al modelo relacional",
+      "page": 6
+    },
+    {
+      "level": 1,
+      "text": "1.3. Paradigmas: Lenguajes declarativos (SQL) frente a procedimentales (PL/SQL, T-SQL)9",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.4. El ciclo de vida de una consulta: Parseo, optimización y ejecución",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "text": "2. El Estándar ANSI SQL15",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Organismos de estandarización (ANSI e ISO)",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "text": "2.2. Evolución y versiones clave",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "text": "2.3. Elementos comunes del estándar",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "text": "2.4. Niveles de conformidad del estándar (Core, Enhanced) 2.5.Portabilidad vs. Rendimiento:Extensiones propietarias (Oracle,SQL Server,",
+      "page": 22
+    },
+    {
+      "level": 2,
+      "text": "PostgreSQL, MySQL)",
+      "page": 24
+    },
+    {
+      "level": 0,
+      "text": "3. Clasificación funcional del lenguaje SQL28",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. DDL (Definición): Creación y modificación de estructuras (CREATE,ALTER,DROP)",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "text": "3.2. DML (Manipulación): Gestión de datos (INSERT,UPDATE,DELETE)",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "text": "3.3. DQL (Interrogación): La sentenciaSELECTy el álgebra relacional",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "text": "3.4. DCL (Control): Gestión de seguridad (GRANT, REVOKE)",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "text": "3.5. TCL (Transacciones): Control de atomicidad (COMMIT, ROLLBACK, SAVEPOINT). .38",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "4. Lenguajes de interrogación de bases de datos41",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. Concepto y finalidad",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "text": "4.2. Álgebra relacional como base teórica",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "text": "4.3. Estructura básica de una consulta SQL",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "text": "4.4. Operaciones de interrogación más habituales",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "text": "4.5. Consultas avanzadas y optimización básica",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "text": "4.6. Ventajas del uso de lenguajes de interrogación",
+      "page": 77
+    },
+    {
+      "level": 0,
+      "text": "5. Procedimientos almacenados (Stored Procedures)83",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "5.1. Concepto: Lógica de negocio en el servidor",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "text": "5.2. Sintaxis y estructura de bloque (BEGIN…END)",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "text": "5.3. Gestión de parámetros: Entrada (IN), Salida (OUT) y Entrada/Salida (INOUT)",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "text": "5.4. Elementos de programación procedimental",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "text": "5.5. Gestión de cursores: Procesamiento fila a fila",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "text": "5.6. Manejo de excepciones y errores (DECLAREHANDLER,SQLSTATE)",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "text": "5.7. Gestión de transacciones dentro de procedimientos",
+      "page": 103
+    },
+    {
+      "level": 0,
+      "text": "6. Funciones de Usuario (Stored Functions)107",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "6.1. Diferencias fundamentales con los procedimientos (Retorno de valor, uso en SQL).107",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "6.2. Tipos de funciones: Escalares vs. Tabulares (Table-Valued)",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "text": "6.3. Determinismo y efectos secundarios (Side effects)",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "text": "6.4. Funciones nativas del sistema vs. Funciones definidas por el usuario (UDF)",
+      "page": 112
+    },
+    {
+      "level": 0,
+      "text": "7. Disparadores (Triggers)116",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "7.1. Definición y arquitectura orientada a eventos en BD",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "text": "7.2. Clasificación",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "text": "7.3. Acceso a datos en transición: PseudotablasOLDyNEW",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "text": "7.4. Restricciones y problemas comunes: Tablas mutantes y bucles recursivos",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "text": "7.5. Casos de uso: Auditoría, integridad referencial compleja y campos calculados",
+      "page": 128
+    },
+    {
+      "level": 0,
+      "text": "8. Eventos Programados (Event Scheduler)132",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "8.1. Concepto: Automatización temporal (Cron interno del SGBD)",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "text": "8.2. Sintaxis de creación y planificación (EVERY,AT)",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "text": "8.3. Estado del planificador y gestión de eventos",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "text": "8.4. Diferencias entre Evento (temporal) y Disparador (reactivo)",
+      "page": 138
+    },
+    {
+      "level": 0,
+      "text": "9. Seguridad y buenas prácticas141",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "9.1. Modelo de seguridad en código almacenado: Derechos del Definidor vs. Invocador.141",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "9.2. Prevención de inyección SQL en procedimientos (SQL Dinámico)",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "text": "9.3. Ventajas e inconvenientes de la lógica en BD vs. lógica en Aplicación",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "text": "9.4. Mantenimiento y depuración",
+      "page": 147
+    },
+    {
+      "level": 0,
+      "text": "10. Conclusiones151",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "10.1. Importancia de la estandarización ANSI",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "text": "10.2. Resumen comparativo: ¿Cuándo usar un Procedimiento, una Función o un Trigger? 153",
+      "page": null
+    }
+  ]
+}

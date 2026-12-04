@@ -1,0 +1,105 @@
+{
+  "id": "III.9",
+  "source": "b3_9 - Repositorios. Metodologías. Pruebas.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Repositorios: estructura y funcionamiento3",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Concepto y tipos de repositorios de software",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "1.2. Generación de código y documentación",
+      "page": 10
+    },
+    {
+      "level": 0,
+      "text": "2. Metodologías de desarrollo de software17",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Metodologías tradicionales",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "text": "2.2. Metodologías ágiles",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "text": "2.3. Integración y entrega continua (CI/CD)",
+      "page": 34
+    },
+    {
+      "level": 0,
+      "text": "3. Pruebas de software42",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. Fundamentos y clasificación de las pruebas",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "text": "3.2. Técnicas y tipos de pruebas específicos",
+      "page": 50
+    },
+    {
+      "level": 1,
+      "text": "3.3. Herramientas de prueba y gestión de defectos",
+      "page": 56
+    },
+    {
+      "level": 0,
+      "text": "4. Programas para control de versiones65",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. Sistemas de control de versiones centralizados",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "text": "4.2. Sistemas de control de versiones distribuidos: Git",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "text": "4.3. Buenas prácticas en control de versiones",
+      "page": 81
+    },
+    {
+      "level": 0,
+      "text": "5. Plataformas de desarrollo colaborativo de software87",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "5.1. Características y servicios de las plataformas colaborativas",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "text": "5.2. Flujos de trabajo colaborativos",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "text": "5.3. Integración de herramientas en la plataforma",
+      "page": 99
+    }
+  ]
+}

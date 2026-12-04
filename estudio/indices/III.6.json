@@ -1,0 +1,120 @@
+{
+  "id": "III.6",
+  "source": "b3_6 - Cliente-servidor. Servicios web.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Arquitectura de sistemas cliente/servidor3",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Conceptos fundamentales y evolución",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "1.2. Componentes de la arquitectura",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "text": "1.3. Operación y funcionamiento",
+      "page": 19
+    },
+    {
+      "level": 0,
+      "text": "2. Arquitecturas multicapas (N-Tier)28",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Fundamentos y evolución",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "text": "2.2. Estructura y componentes en tres capas",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "text": "2.3. Consideraciones de diseño",
+      "page": 44
+    },
+    {
+      "level": 0,
+      "text": "3. Arquitecturas orientadas a servicios53",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. Fundamentos y evolución arquitectónica",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "text": "3.2. Servicios web SOAP",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "text": "3.3. Servicios web RESTful",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "text": "3.4. Paradigmas modernos de servicios web",
+      "page": 80
+    },
+    {
+      "level": 0,
+      "text": "4. Protocolos de comunicación en servicios web90",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. HTTP como protocolo base de los servicios web",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "text": "4.2. Formatos de representación de datos",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "text": "4.3. Otros protocolos relevantes en arquitecturas de servicios",
+      "page": 105
+    },
+    {
+      "level": 0,
+      "text": "5. Seguridad aplicada al diseño de arquitecturas y APIs111",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "5.1. Superficie de ataque en arquitecturas de servicios",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "text": "5.2. Autenticación y autorización en servicios web",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "text": "5.3. Seguridad en el diseño multicapa",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "text": "5.4. Buenas prácticas de diseño seguro en APIs",
+      "page": 137
+    }
+  ]
+}

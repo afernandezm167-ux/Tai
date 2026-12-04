@@ -1,0 +1,105 @@
+{
+  "id": "IV.3",
+  "source": "b4_3 - Correo. Contenedores. Cloud.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Administración de servidores de correo electrónico3",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Conceptos fundamentales del correo electrónico",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "1.2. Protocolos de correo electrónico",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "text": "1.3. Instalación y configuración de servidores de correo",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "text": "1.4. Seguridad en servidores de correo",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "text": "1.5. Gestión de spam y filtrado",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "text": "1.6. Administración y mantenimiento",
+      "page": 52
+    },
+    {
+      "level": 0,
+      "text": "2. Administración de contenedores63",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Introducción a la contenedorización",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "text": "2.2. Docker",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "text": "2.3. Otras tecnologías de contenedores",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "text": "2.4. Orquestación de contenedores",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "text": "2.5. Seguridad en contenedores",
+      "page": 107
+    },
+    {
+      "level": 0,
+      "text": "3. Administración de microservicios119",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. Arquitectura de microservicios",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "text": "3.2. Diseño de microservicios",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "text": "3.3. Despliegue de microservicios",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "text": "3.4. Monitorización y observabilidad",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "text": "3.5. Gestión de configuración y secretos",
+      "page": 157
+    }
+  ]
+}

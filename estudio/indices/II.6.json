@@ -1,0 +1,109 @@
+{
+  "id": "II.6",
+  "source": "b2_6 - IA e inteligencia de negocio.pdf",
+  "levels": [
+    81
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción y alcance del tema",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "2. Inteligencia artificial: conceptos y evolución",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "3. Aprendizaje automático",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "4. Algoritmos más frecuentes",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "5. Evaluación de modelos y métricas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "6. Aprendizaje profundo e IA generativa",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "7. Sesgo, equidad, explicabilidad y riesgos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "8. Marco normativo de la IA",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "9. IA en la Administración pública",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "10. Inteligencia de negocio: conceptos y arquitectura",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "11. Almacén de datos y modelo dimensional",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "12. ETL, ELT, calidad y gobierno del dato",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "13. OLAP y cuadros de mando",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "14. Minería y analítica de datos, big data y datos abiertos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "15. Ejercicios resueltos de métricas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "16. Caso completo de inteligencia de negocio",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "17. Cuadro de repaso rápido",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "18. Dudas marcadas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "19. Preguntas tipo test",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "20. Fuentes para contrastar y ampliar",
+      "page": null
+    }
+  ]
+}

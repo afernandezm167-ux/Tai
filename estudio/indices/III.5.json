@@ -1,0 +1,175 @@
+{
+  "id": "III.5",
+  "source": "b3_5 - Jakarta EE y .NET.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción3",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Evolución de las arquitecturas empresariales: de monolíticas a distribuidas",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "text": "1.2. Comparativa general entre Java EE/Jakarta EE y .NET",
+      "page": 6
+    },
+    {
+      "level": 1,
+      "text": "1.3. El ecosistema gestionado (Managed Runtime): JVM y CLR",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "text": "1.4. Objetivos y alcance del tema",
+      "page": 10
+    },
+    {
+      "level": 0,
+      "text": "2. Arquitectura Java EE/Jakarta EE12",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Características generales",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "text": "2.2. Lenguajes y tecnologías",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "text": "2.3. Componentes de lógica y negocio",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "text": "2.4. Persistencia en Jakarta EE",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "text": "2.5. Seguridad en Jakarta EE",
+      "page": 48
+    },
+    {
+      "level": 0,
+      "text": "3. Plataforma .NET59",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. Características generales",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "text": "3.2. Lenguajes y tecnologías",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "text": "3.3. Componentes de lógica y negocio",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "text": "3.4. Persistencia en .NET",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "text": "3.5. Seguridad en .NET",
+      "page": 101
+    },
+    {
+      "level": 0,
+      "text": "4. Desarrollo de interfaces (Capa de presentación)114",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. Interfaces web clásicas (Server-Side Rendering)",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "text": "4.2. Interfaces web modernas y SPAs",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "text": "4.3. Interfaces de escritorio (mención breve)",
+      "page": 128
+    },
+    {
+      "level": 0,
+      "text": "5. Elementos comunes y patrones de arquitectura134",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "5.1. Inyección de dependencias",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "text": "5.2. Patrones arquitectónicos",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "text": "5.3. Configuración y gestión de entornos",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "text": "5.4. Middleware y pipeline de procesamiento",
+      "page": 154
+    },
+    {
+      "level": 0,
+      "text": "6. Comparativa funcional y tendencias160",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "6.1. Rendimiento y despliegue",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "text": "6.2. Ecosistema y comunidad",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "text": "6.3. Curva de aprendizaje y multiplataforma",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "text": "6.4. Licenciamiento y costes",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "text": "6.5. Evolución futura: Cloud-native y contenedores",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "text": "6.6. Casos de uso recomendados por plataforma",
+      "page": 172
+    }
+  ]
+}

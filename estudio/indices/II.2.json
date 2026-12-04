@@ -1,0 +1,195 @@
+{
+  "id": "II.2",
+  "source": "b2_2 - Periféricos.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Periféricos: conceptos generales3",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Definición de periférico y composición dual",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "1.2. Clasificación funcional",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "text": "1.3. Clasificación por modo de acceso",
+      "page": 6
+    },
+    {
+      "level": 1,
+      "text": "1.4. Clasificación por gestión del SO",
+      "page": 8
+    },
+    {
+      "level": 1,
+      "text": "1.5. Métodos de transferencia y sincronización (UCP-Periférico)",
+      "page": 10
+    },
+    {
+      "level": 1,
+      "text": "1.6. Parámetros de calidad",
+      "page": 12
+    },
+    {
+      "level": 0,
+      "text": "2. Conectividad y puertos de conexión15",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Interfaces serie y paralelo clásicas",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "text": "2.2. El estándar USB (Universal Serial Bus)",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "text": "2.3. FireWire (IEEE 1394): versiones 400, 800, s1600 y s3200",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "text": "2.4. Thunderbolt: tecnología óptica y evolución",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "text": "2.5. Conectividad de video y audio",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "text": "2.6. Conectividad de red y alimentación",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "text": "2.7. Tecnologías inalámbricas",
+      "page": 26
+    },
+    {
+      "level": 0,
+      "text": "3. Administración y gestión por el Sistema Operativo29",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. El papel del Firmware y la BIOS/UEFI",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "text": "3.2. Controladores de dispositivo (Drivers)",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "text": "3.3. Plug and Play (PnP) y arbitraje de recursos",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "text": "3.4. Hot-plug y Hot-swap (Conexión en caliente)",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "text": "3.5. Herramientas de gestión",
+      "page": 37
+    },
+    {
+      "level": 0,
+      "text": "4. Elementos de impresión39",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. Tecnologías de impresión sin impacto",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "text": "4.2. Lenguajes de Descripción de Página (PDL): PCL y PostScript",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "text": "4.3. Parámetros técnicos: resolución, velocidad y memoria intermedia",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "text": "4.4. Gestión de impresión en red: colas de impresión, spoolers y servidores de impresión45",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.5. Impresión 3D: tecnologías FDM, SLA y SLS",
+      "page": 47
+    },
+    {
+      "level": 0,
+      "text": "5. Elementos de almacenamiento masivo50",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "5.1. Soporte Magnético",
+      "page": 50
+    },
+    {
+      "level": 1,
+      "text": "5.2. Unidades de Estado Sólido (SSD)",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "text": "5.3. Almacenamiento Óptico: CD, DVD y Blu-Ray",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "text": "5.4. Sistemas RAID (Redundant Array of Independent Disks)",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "text": "5.5. Almacenamiento en Red: NAS (file level) vs SAN (block level)",
+      "page": 59
+    },
+    {
+      "level": 0,
+      "text": "6. Elementos de visualización y digitalización63",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "6.1. Tecnologías de pantalla",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "text": "6.2. La tarjeta gráfica (GPU)",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "text": "6.3. Escáner y digitalización Anexo I - Enunciados de exámenes70",
+      "page": 67
+    }
+  ]
+}

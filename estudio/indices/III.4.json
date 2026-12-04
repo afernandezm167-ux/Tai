@@ -1,0 +1,185 @@
+{
+  "id": "III.4",
+  "source": "b3_4 - POO. Patrones. UML.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción a la progración orientada a objetos3",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Evolución de los paradigmas de programación",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "text": "1.2. Concepto y fundamentos de la POO",
+      "page": 6
+    },
+    {
+      "level": 1,
+      "text": "1.3. Principios básicos de la POO",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "text": "2. Elementos y componentes software en POO.12",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Objetos",
+      "page": 12
+    },
+    {
+      "level": 1,
+      "text": "2.2. Clases",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "text": "2.3. Herencia",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "text": "2.4. Métodos",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "text": "2.5. Sobrecarga",
+      "page": 43
+    },
+    {
+      "level": 0,
+      "text": "3. Principios fundamentales de la POO52",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. Encapsulación",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "text": "3.2. Abstracción",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "text": "3.3. Herencia",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "text": "3.4. Polimorfismo",
+      "page": 61
+    },
+    {
+      "level": 0,
+      "text": "4. Ventajas e inconvenientes de la POO64",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. Ventajas",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "text": "4.2. Inconvenientes",
+      "page": 75
+    },
+    {
+      "level": 0,
+      "text": "5. Patrones de diseño83",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "5.1. Concepto y clasificación",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "text": "5.2. Patrones creacionales",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "text": "5.3. Patrones estructurales",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "text": "5.4. Patrones de comportamiento",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "text": "5.5. Aplicación práctica de los patrones",
+      "page": 127
+    },
+    {
+      "level": 0,
+      "text": "6. Lenguaje de modelado unificado (UML)131",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "6.1. Introducción a UML",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "text": "6.2. Diagramas estructurales",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "text": "6.3. Diagramas de comportamiento",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "text": "6.4. Relaciones en UML",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "text": "6.5. Herramientas de modelado UML",
+      "page": 170
+    },
+    {
+      "level": 0,
+      "text": "7. Conclusiones173",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "7.1. El cambio de paradigma: De lo procedimental a lo objetual",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "text": "7.2. Estandarización y Comunicación: El rol de UML",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "text": "7.3. Eficiencia y Calidad: La aportación de los Patrones de Diseño",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "text": "7.4. Síntesis para el examen TAI",
+      "page": 174
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "III.8",
+  "source": "b3_8 - Accesibilidad y usabilidad.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Accesibilidad y diseño universal3",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Fundamentos de accesibilidad digital",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "1.2. Estándares y pautas técnicas de accesibilidad",
+      "page": 10
+    },
+    {
+      "level": 1,
+      "text": "1.3. Accesibilidad en productos y servicios de la sociedad de la información",
+      "page": 19
+    },
+    {
+      "level": 0,
+      "text": "2. Usabilidad26",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Fundamentos de usabilidad e interacción persona-ordenador",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "text": "2.2. Proceso de diseño centrado en el usuario (DCU)",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "text": "2.3. Evaluación de usabilidad",
+      "page": 42
+    },
+    {
+      "level": 0,
+      "text": "3. Confidencialidad y disponibilidad en puestos de usuario final49",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. Principios de seguridad de la información en el puesto de trabajo",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "text": "3.2. Amenazas y medidas de protección en el puesto de usuario",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "text": "3.3. Normativa aplicable al puesto de usuario final",
+      "page": 66
+    },
+    {
+      "level": 0,
+      "text": "4. Seguridad en el desarrollo de sistemas75",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. Principios de seguridad por diseño",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "text": "4.2. Vulnerabilidades comunes y codificación segura",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "text": "4.3. Ciclo de vida de desarrollo seguro (SSDLC)",
+      "page": 92
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "III.1",
+  "source": "b3_1 - Diseño de bases de datos.pdf",
+  "levels": [
+    57
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción al modelado de datos y niveles de abstracción3",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "2. El modelo Entidad-Relación (E/R) de Chen8",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "3. El modelo Entidad-Relación Extendido (MER)15",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "4. El modelo lógico relacional: Estructuras y fundamentos20",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "5. Reglas de integridad del modelo relacional26",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "6. Reglas de Codd para sistemas de gestión de bases de datos relacionales32",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "7. Metodología y etapas del diseño de bases de datos46",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "8. Teoría de la normalización55",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "9. Técnicas de apoyo: Diagramas de Flujo de Datos (DFD)65",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "10. Preguntas de exámenes anteriores72 Anexo II - Preguntas de test anteriores81 Anexo III - Respuestas107",
+      "page": null
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "IV.4",
+  "source": "b4_4 - Redes LAN. Usuarios. Monitorización.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Administración de redes de área local (LAN)3",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Conceptos generales de redes LAN",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "1.2. Arquitectura y diseño de redes LAN",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "text": "1.3. Servicios básicos en redes LAN",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "text": "1.4. Seguridad en redes LAN",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "text": "1.5. Administración y mantenimiento",
+      "page": 55
+    },
+    {
+      "level": 0,
+      "text": "2. Gestión de usuarios68",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Conceptos fundamentales",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "text": "2.2. Servicios de directorio",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "text": "2.3. Políticas de acceso",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "text": "2.4. Gestión centralizada",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "text": "2.5. Auditoría y cumplimiento",
+      "page": 103
+    },
+    {
+      "level": 0,
+      "text": "3. Gestión de dispositivos112",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. Inventario y clasificación",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "text": "3.2. Configuración de dispositivos de red",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "text": "3.3. Administración remota",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "text": "3.4. Actualizaciones y parches",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "text": "3.5. Gestión de estaciones de trabajo",
+      "page": 148
+    },
+    {
+      "level": 0,
+      "text": "4. Monitorización y control de tráfico156",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. Fundamentos de monitorización",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "text": "4.2. Herramientas y protocolos",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "text": "4.3. Análisis y diagnóstico",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "text": "4.4. Control de tráfico",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "text": "4.5. Seguridad y detección de amenazas",
+      "page": 188
+    }
+  ]
+}

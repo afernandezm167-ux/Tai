@@ -1,0 +1,94 @@
+{
+  "id": "IV.9",
+  "source": "b4_9 - Seguridad en redes y acceso remoto.pdf",
+  "levels": [
+    81
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción y alcance del tema",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "2. Conceptos básicos de seguridad aplicados a redes",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "3. Amenazas y ataques en redes",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "4. Arquitectura defensiva y segmentación",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "5. Seguridad perimetral: cortafuegos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "6. Proxies, WAF, IDS/IPS y otros controles",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "7. Seguridad en la LAN y en la red inalámbrica",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "8. Redes privadas virtuales (VPN)",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "9. Acceso remoto seguro",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "10. Seguridad en el puesto del usuario",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "11. Monitorización y gestión de incidentes",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "12. Marco normativo y herramientas en la Administración",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "13. Casos prácticos resueltos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "14. Cuadro de repaso rápido",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "15. Dudas marcadas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "16. Preguntas tipo test",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "17. Fuentes para contrastar y ampliar",
+      "page": null
+    }
+  ]
+}

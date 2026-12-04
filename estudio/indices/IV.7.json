@@ -1,0 +1,94 @@
+{
+  "id": "IV.7",
+  "source": "b4_7 - Modelos OSI y TCP-IP.pdf",
+  "levels": [
+    81
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción y alcance del tema",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "2. Arquitecturas de red por capas: conceptos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "3. El modelo de referencia OSI",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "4. La arquitectura TCP/IP",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "5. Encapsulación y formato de las unidades de datos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "6. Direccionamiento IPv4",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "7. Subredes, CIDR y VLSM",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "8. Protocolos auxiliares de IPv4: ARP, ICMP, DHCP y NAT",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "9. IPv6",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "10. La capa de transporte: TCP, UDP y otros",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "11. Encaminamiento",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "12. Herramientas de diagnóstico",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "13. Ejercicios resueltos de direccionamiento y encaminamiento",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "14. Cuadro de repaso rápido",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "15. Dudas marcadas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "16. Preguntas tipo test",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "17. Fuentes para contrastar y ampliar",
+      "page": null
+    }
+  ]
+}

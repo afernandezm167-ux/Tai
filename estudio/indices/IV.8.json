@@ -1,0 +1,99 @@
+{
+  "id": "IV.8",
+  "source": "b4_8 - Internet, HTTP y TLS.pdf",
+  "levels": [
+    81
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción y alcance del tema",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "2. Origen y evolución de Internet",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "3. Gobernanza y organismos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "4. Arquitectura de red de Internet",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "5. El sistema de nombres de dominio (DNS)",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "6. Servicios clásicos de Internet",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "7. La Web: URL, HTML y evolución",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "8. HTTP: mensajes, métodos y códigos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "9. Cabeceras, caché, cookies y CORS",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "10. Versiones de HTTP",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "11. HTTPS, SSL y TLS",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "12. Certificados y cadena de confianza en la Web",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "13. Tecnologías históricas frente a actuales",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "14. Ejercicios y casos resueltos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "15. Cuadro de repaso rápido",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "16. Dudas marcadas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "17. Preguntas tipo test",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "18. Fuentes para contrastar y ampliar",
+      "page": null
+    }
+  ]
+}

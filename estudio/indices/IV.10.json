@@ -1,0 +1,99 @@
+{
+  "id": "IV.10",
+  "source": "b4_10 - Redes locales.pdf",
+  "levels": [
+    81
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción y alcance del tema",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "2. Concepto, características y normas de las redes locales",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "3. Tipología: topologías físicas y lógicas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "4. Técnicas de transmisión en las LAN",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "5. Ethernet: evolución y variantes",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "6. La trama Ethernet y el direccionamiento MAC",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "7. Métodos de acceso al medio",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "8. Dispositivos de interconexión",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "9. Conmutación: funcionamiento de un switch",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "10. Redes de área local virtuales (VLAN)",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "11. Protocolo de árbol de expansión (STP)",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "12. Agregación de enlaces, PoE y calidad de servicio",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "13. Diseño de una LAN y cableado estructurado",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "14. Ejercicios resueltos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "15. Cuadro de repaso rápido",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "16. Dudas marcadas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "17. Preguntas tipo test",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "18. Fuentes para contrastar y ampliar",
+      "page": null
+    }
+  ]
+}

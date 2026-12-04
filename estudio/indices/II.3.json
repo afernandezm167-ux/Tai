@@ -1,0 +1,170 @@
+{
+  "id": "II.3",
+  "source": "b2_3 - Estructuras de datos. Algoritmos. Ficheros.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Tipos Abstractos de Datos (TAD)3",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. Concepto y características de los tipos abstractos de datos",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "1.2. Especificación de TAD: sintaxis y semántica",
+      "page": 5
+    },
+    {
+      "level": 1,
+      "text": "1.3. Implementación de TAD: separación entre interfaz e implementación",
+      "page": 8
+    },
+    {
+      "level": 1,
+      "text": "1.4. TAD fundamentales",
+      "page": 10
+    },
+    {
+      "level": 0,
+      "text": "2. Estructuras de Datos22",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Estructuras de datos lineales",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "text": "2.2. Estructuras de datos no lineales",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "text": "2.3. Tablas hash",
+      "page": 44
+    },
+    {
+      "level": 0,
+      "text": "3. Organización de Ficheros51",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. Organización de ficheros",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "text": "3.2. Organización secuencial de ficheros",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "text": "3.3. Organización directa o aleatoria",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "text": "3.4. Organización indexada",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "text": "3.5. Organización secuencial indexada (ISAM)",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "text": "3.6. Métodos de acceso y gestión de ficheros",
+      "page": 83
+    },
+    {
+      "level": 0,
+      "text": "4. Algoritmos91",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. Fundamentos de análisis de algoritmos",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "text": "4.2. Estrategias de diseño de algoritmos",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "text": "4.3. Algoritmos de ordenación",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "text": "4.4. Algoritmos de búsqueda",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "text": "4.5. Algoritmos sobre grafos",
+      "page": 130
+    },
+    {
+      "level": 1,
+      "text": "4.6. Algoritmos de procesamiento de cadenas",
+      "page": 139
+    },
+    {
+      "level": 0,
+      "text": "5. Formatos de Información y Ficheros147",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "5.1. Formatos de texto",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "text": "5.2. Formatos de datos estructurados",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "text": "5.3. Formatos de intercambio y serialización",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "text": "5.4. Formatos de bases de datos",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "text": "5.5. Formatos multimedia",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "text": "5.6. Formatos de compresión y archivo",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "text": "5.7. Formatos ejecutables y de sistema",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "text": "5.8. Metadatos y sistemas de ficheros",
+      "page": 210
+    }
+  ]
+}

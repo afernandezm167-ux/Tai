@@ -1,0 +1,86 @@
+{
+  "id": "IV.5",
+  "source": "b4_5 - Seguridad.pdf",
+  "levels": [
+    57,
+    73,
+    98
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Marco normativo y regulatorio3",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.1. El Esquema Nacional de Seguridad (ENS)",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "text": "1.1.1. Principios básicos, categorías de sistemas y niveles de seguridad",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "text": "1.1.2. Medidas de seguridad del ENS: marco de aplicación",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "text": "2. Conceptos fundamentales de seguridad de la información19",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.2. La triada CIA y propiedades ampliadas",
+      "page": 19
+    },
+    {
+      "level": 2,
+      "text": "2.2.1. Confidencialidad, integridad y disponibilidad",
+      "page": 19
+    },
+    {
+      "level": 2,
+      "text": "2.2.2. Autenticidad, trazabilidad y no repudio",
+      "page": 20
+    },
+    {
+      "level": 2,
+      "text": "2.2.3. Las cinco dimensiones del ENS como sistema integrado",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "text": "2.3. Gestión del riesgo",
+      "page": 23
+    },
+    {
+      "level": 2,
+      "text": "2.3.1. Conceptos: amenaza, vulnerabilidad, riesgo e impacto",
+      "page": 23
+    },
+    {
+      "level": 2,
+      "text": "2.3.2. Análisis y tratamiento del riesgo: metodología MAGERIT",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "text": "3.2. Control de acceso físico",
+      "page": 30
+    },
+    {
+      "level": 2,
+      "text": "3.2.1. Sistemas de identificación y autenticación física",
+      "page": 30
+    },
+    {
+      "level": 2,
+      "text": "3.2.2. Perímetros de seguridad y zonas de acceso restringido",
+      "page": 33
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "I.3",
+  "source": "b1_3 - El Gobierno.pdf",
+  "levels": [
+    73,
+    98,
+    133
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "I. El Gobierno: composición, nombramiento y cese",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "1. Funciones y Composición del Gobierno (Artículos 97 y 98)",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "text": "Tabla de Composición y Roles",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "2. El Nombramiento del Presidente (Artículo 99)",
+      "page": 4
+    },
+    {
+      "level": 2,
+      "text": "Esquema del Proceso de Investidura",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "text": "3. Nombramiento de los demás miembros (Artículo 100)",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "text": "4. El Cese del Gobierno (Artículo 101)",
+      "page": 5
+    },
+    {
+      "level": 2,
+      "text": "Causas Detalladas de Cese",
+      "page": 5
+    },
+    {
+      "level": 1,
+      "text": "5. Responsabilidad Criminal (Artículo 102)",
+      "page": 5
+    },
+    {
+      "level": 0,
+      "text": "II. Funciones del Gobierno",
+      "page": 6
+    },
+    {
+      "level": 1,
+      "text": "1. El Marco General: El Artículo 97 CE",
+      "page": 6
+    },
+    {
+      "level": 2,
+      "text": "A. Dirección de la política interior",
+      "page": 6
+    },
+    {
+      "level": 2,
+      "text": "B. Dirección de la política exterior",
+      "page": 6
+    },
+    {
+      "level": 2,
+      "text": "C. Dirección de la Administración civil y militar",
+      "page": 6
+    },
+    {
+      "level": 2,
+      "text": "D. Dirección de la defensa del Estado",
+      "page": 6
+    },
+    {
+      "level": 2,
+      "text": "E. Función ejecutiva y potestad reglamentaria",
+      "page": 7
+    },
+    {
+      "level": 1,
+      "text": "2. Funciones Normativas y Legislativas",
+      "page": 7
+    },
+    {
+      "level": 1,
+      "text": "3. Funciones Económicas y Presupuestarias",
+      "page": 7
+    },
+    {
+      "level": 1,
+      "text": "4. Funciones en Situaciones de Crisis (Art. 116)",
+      "page": 7
+    },
+    {
+      "level": 1,
+      "text": "5. Resumen de funciones para el examen",
+      "page": 8
+    },
+    {
+      "level": 2,
+      "text": "Esquema de Funciones por Ámbito",
+      "page": 8
+    },
+    {
+      "level": 1,
+      "text": "6. Control de las funciones (Art. 108)",
+      "page": 8
+    },
+    {
+      "level": 0,
+      "text": "III. Relaciones entre el Gobierno y las Cortes Generales",
+      "page": 8
+    },
+    {
+      "level": 1,
+      "text": "1. El Principio de Responsabilidad (Artículo 108)",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "text": "2. Información y Control Ordinario (Artículos 109 a 111)",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "text": "3. La Cuestión de Confianza (Artículo 112)",
+      "page": 9
+    },
+    {
+      "level": 2,
+      "text": "Puntos clave para el test:",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "text": "4. La Moción de Censura (Artículo 113)",
+      "page": 10
+    },
+    {
+      "level": 2,
+      "text": "Esquema de plazos y mayorías:",
+      "page": 10
+    },
+    {
+      "level": 1,
+      "text": "5. Comparativa: Cuestión de Confianza vs. Moción de Censura",
+      "page": 10
+    },
+    {
+      "level": 1,
+      "text": "6. La Disolución de las Cámaras (Artículo 115)",
+      "page": 11
+    },
+    {
+      "level": 2,
+      "text": "Límites a la disolución:",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "text": "7. Los Estados de Alarma, Excepción y Sitio (Artículo 116)",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "text": "ANEXO I: Estado de alarma, excepción y sitio",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "text": "Literal del Artículo 116 de la Constitución Española de 1978 1",
+      "page": 12
+    },
+    {
+      "level": 1,
+      "text": "Análisis Comparativo de los Estados (Tabla de Estudio)",
+      "page": 12
+    },
+    {
+      "level": 1,
+      "text": "1. El Estado de Alarma (Art. 116.2)",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "text": "2. El Estado de Excepción (Art. 116.3)",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "text": "3. El Estado de Sitio (Art. 116.4)",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "text": "4. Suspensión de Derechos Fundamentales (Relación con el Art. 55)",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "text": "5. Garantía de Continuidad Institucional (Art. 116.5)",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "text": "Resumen de Aspectos Críticos para el Examen",
+      "page": 14
+    },
+    {
+      "level": 0,
+      "text": "IV. Preguntas de examen",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "text": "Esquema de Control y Mayorías Parlamentarias",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "text": "50 Preguntas de Examen (Enunciados)",
+      "page": 15
+    }
+  ]
+}

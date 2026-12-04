@@ -1,0 +1,175 @@
+{
+  "id": "IV.2",
+  "source": "b4_2 - Administración de BBDD. Backup.pdf",
+  "levels": [
+    57,
+    73
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Administración de Bases de Datos3 1.1 Concepto y Tipología de SGBD",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1.2. Funciones del Administrador (DBA): Administración Lógica y Física",
+      "page": 8
+    },
+    {
+      "level": 1,
+      "text": "1.3. Mantenimiento y Optimización",
+      "page": 16
+    },
+    {
+      "level": 0,
+      "text": "2. Sistemas de Almacenamiento25",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "2.1. Arquitecturas de almacenamiento",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "text": "2.2. Tecnologías de interconexión y protocolos",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "text": "2.3. Tecnologías de soporte físico (Hardware)",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "text": "2.4. Organización y fiabilidad del dato",
+      "page": 45
+    },
+    {
+      "level": 0,
+      "text": "3. Virtualización del Almacenamiento55",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "3.1. Concepto y objetivos",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "text": "3.2. Taxonomía: Implementaciones de virtualización",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "text": "3.3. Beneficios aplicados a la administración de bases de datos",
+      "page": 65
+    },
+    {
+      "level": 0,
+      "text": "4. Políticas, sistemas y procedimientos de backup y su recuperación74",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "4.1. Fundamentos de la protección de datos",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "text": "4.2. Estrategias y políticas de copias de seguridad",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "text": "4.3. Sistemas y tecnologías de backup",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "text": "4.4. Procedimientos de recuperación (Restore) y Continuidad",
+      "page": 94
+    },
+    {
+      "level": 0,
+      "text": "5. Backup de sistemas físicos y virtuales103",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "5.1. Retos y técnicas del backup en entornos físicos",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "text": "5.2. Paradigma del backup en entornos virtuales",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "text": "5.3. Backup de Bases de Datos en entornos virtuales",
+      "page": 117
+    },
+    {
+      "level": 0,
+      "text": "6. Virtualización de sistemas (Servidores)124",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "6.1. Fundamentos teóricos y arquitectura",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "text": "6.2. El Hipervisor y Técnicas de Virtualización",
+      "page": 130
+    },
+    {
+      "level": 1,
+      "text": "6.3. Virtualización aplicada a Bases de Datos",
+      "page": 138
+    },
+    {
+      "level": 0,
+      "text": "7. Virtualización de puestos de usuario145",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "7.1. Infraestructura de Escritorio Virtual (VDI)",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "text": "7.2. Protocolos y Plataformas",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "text": "7.3. Integración con el Backend",
+      "page": 154
+    },
+    {
+      "level": 0,
+      "text": "8. Integración, tendencias actuales y seguridad159",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "8.1. Convergencia de infraestructuras",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "text": "8.2. Evolución del Backup y la Recuperación",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "text": "8.3. Ciberseguridad aplicada a la continuidad",
+      "page": 166
+    }
+  ]
+}

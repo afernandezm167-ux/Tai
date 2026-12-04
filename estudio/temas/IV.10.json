@@ -1,21 +1,15 @@
 {
   "id": "IV.10",
   "originalPages": 30,
-  "readingPages": 16,
+  "readingPages": 15,
   "figures": 0,
   "notes": [],
   "reading": [
     {
       "page": 3,
-      "pageEnd": 3,
-      "label": "1. Introducción y alcance del tema",
-      "text": "- Alcance de metros a pocos kilómetros.\n\n- Velocidades de 100 Mbit/s a 100 Gbit/s o más en el núcleo.\n\n- Propiedad y gestión de la propia organización.\n\n- Medio compartido (histórico) o conmutado (actual).\n\n- Difusión dentro del segmento: todos los equipos de una VLAN reciben las tramas de difusión. Ventajas: compartir recursos (impresoras, ficheros, acceso a Internet), comunicación interna, administración centralizada, seguridad y copias centralizadas."
-    },
-    {
-      "page": 3,
       "pageEnd": 4,
-      "label": "2. Concepto, características y normas de las redes locales",
-      "text": "2.2 El comité IEEE 802 El IEEE 802 normaliza las LAN y MAN. Sus normas cubren las capas física y de enlace de OSI; la capa de enlace se divide en las subcapas LLC y MAC. Norma Contenido 802.1 Arquitectura, puentes y gestión: 802.1D (puentes y STP), 802.1Q (VLAN), 802.1w (RSTP, integrada en 802.1D-2004), 802.1s (MSTP, integrada en 802.1Q), 802.1X (control de acceso por puerto), 802.1AX (agregación de enlaces, antes 802.3ad), 802.1p (prioridades, hoy dentro de 802.1Q), 802.1AE (MACsec), 802.1ad (Q-in-Q) 802.2 LLC (control lógico del enlace) 802.3 Ethernet (CSMA/CD) y todas sus variantes físicas; PoE (802.3af/at/bt) 802.4 Token Bus (disuelto) 802.5 Token Ring (disuelto) 802.11 Redes inalámbricas (Wi-Fi) 802.15 Redes de área personal: 802.15.1 (base de Bluetooth), 802.15.4 (Zigbee, Thread) 802.16 WiMAX (acceso inalámbrico metropolitano; en desuso) 802.17 Anillo de paquetes resiliente (RPR) 802.22 Redes regionales en espacios en blanco de TV LLC (802.2) ofrece tres tipos de servicio: tipo 1 (sin conexión y sin confirmación, el más usado), tipo 2 (orientado a conexión) y tipo 3 (sin conexión con confirmación). Sus puntos de acceso al servicio son DSAP y SSAP. En la práctica, Ethernet II usa directamente el campo EtherType y LLC aparece sobre todo en 802.11 y en tramas 802.3 con campo de longitud.\n\n2.3 Clasificación de las redes de área local Criterio Tipos Medio Cableadas (Ethernet), inalámbricas (WLAN) Topología Bus, anillo, estrella, árbol, malla Método de acceso Contienda (CSMA/CD, CSMA/CA), paso de testigo, conmutadas Técnica de transmisión Banda base, banda ancha Relación entre equipos Cliente-servidor, igual a igual (peer-to-peer) Ámbito LAN, CAN (campus), WLAN, VLAN (lógica)"
+      "label": "1. Introducción y alcance del tema",
+      "text": "- Alcance de metros a pocos kilómetros.\n\n- Velocidades de 100 Mbit/s a 100 Gbit/s o más en el núcleo.\n\n- Propiedad y gestión de la propia organización.\n\n- Medio compartido (histórico) o conmutado (actual).\n\n- Difusión dentro del segmento: todos los equipos de una VLAN reciben las tramas de difusión. Ventajas: compartir recursos (impresoras, ficheros, acceso a Internet), comunicación interna, administración centralizada, seguridad y copias centralizadas.\n\n2.2 El comité IEEE 802 El IEEE 802 normaliza las LAN y MAN. Sus normas cubren las capas física y de enlace de OSI; la capa de enlace se divide en las subcapas LLC y MAC. Norma Contenido 802.1 Arquitectura, puentes y gestión: 802.1D (puentes y STP), 802.1Q (VLAN), 802.1w (RSTP, integrada en 802.1D-2004), 802.1s (MSTP, integrada en 802.1Q), 802.1X (control de acceso por puerto), 802.1AX (agregación de enlaces, antes 802.3ad), 802.1p (prioridades, hoy dentro de 802.1Q), 802.1AE (MACsec), 802.1ad (Q-in-Q) 802.2 LLC (control lógico del enlace) 802.3 Ethernet (CSMA/CD) y todas sus variantes físicas; PoE (802.3af/at/bt) 802.4 Token Bus (disuelto) 802.5 Token Ring (disuelto) 802.11 Redes inalámbricas (Wi-Fi) 802.15 Redes de área personal: 802.15.1 (base de Bluetooth), 802.15.4 (Zigbee, Thread) 802.16 WiMAX (acceso inalámbrico metropolitano; en desuso) 802.17 Anillo de paquetes resiliente (RPR) 802.22 Redes regionales en espacios en blanco de TV LLC (802.2) ofrece tres tipos de servicio: tipo 1 (sin conexión y sin confirmación, el más usado), tipo 2 (orientado a conexión) y tipo 3 (sin conexión con confirmación). Sus puntos de acceso al servicio son DSAP y SSAP. En la práctica, Ethernet II usa directamente el campo EtherType y LLC aparece sobre todo en 802.11 y en tramas 802.3 con campo de longitud.\n\n2.3 Clasificación de las redes de área local Criterio Tipos Medio Cableadas (Ethernet), inalámbricas (WLAN) Topología Bus, anillo, estrella, árbol, malla Método de acceso Contienda (CSMA/CD, CSMA/CA), paso de testigo, conmutadas Técnica de transmisión Banda base, banda ancha Relación entre equipos Cliente-servidor, igual a igual (peer-to-peer) Ámbito LAN, CAN (campus), WLAN, VLAN (lógica)"
     },
     {
       "page": 4,

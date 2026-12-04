@@ -1,0 +1,114 @@
+{
+  "id": "IV.6",
+  "source": "b4_6 - Comunicaciones.pdf",
+  "levels": [
+    81
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción y alcance del tema",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "2. Elementos de un sistema de comunicación",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "3. Señales y magnitudes: unidades, tasas y capacidad",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "4. Perturbaciones de la transmisión",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "5. Medios de transmisión guiados",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "6. Medios de transmisión no guiados",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "7. Modos de comunicación",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "8. Codificación, modulación y detección de errores",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "9. Multiplexación y acceso al medio compartido",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "10. Equipos terminales y equipos de interconexión y conmutación",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "11. Redes de comunicaciones: clasificación",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "12. Redes de conmutación y redes de difusión",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "13. Redes de acceso y transporte de operador",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "14. Comunicaciones inalámbricas de área local y personal",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "15. Comunicaciones móviles: de 1G a 5G",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "16. Comunicaciones por satélite",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "17. Ejercicios resueltos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "18. Cuadro de repaso rápido",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "19. Dudas marcadas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "20. Preguntas tipo test",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "21. Fuentes para contrastar y ampliar",
+      "page": null
+    }
+  ]
+}

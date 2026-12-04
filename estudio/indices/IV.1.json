@@ -1,0 +1,29 @@
+{
+  "id": "IV.1",
+  "source": "b4_1 - Administración del SO.pdf",
+  "levels": [
+    57
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Actualización del Sistema Operativo3",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "2. Mantenimiento del sistema10",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "3. Reparación y resolución de problemas22",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "4. Preguntas31 Anexo I - Preguntas test de exámenes anteriores41 Anexo II - Soluciones67",
+      "page": null
+    }
+  ]
+}

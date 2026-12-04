@@ -1,0 +1,316 @@
+{
+  "id": "I.2",
+  "source": "b1_2 - Cortes Generales. TC. TS.pdf",
+  "levels": [
+    73,
+    98,
+    133
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "I. LAS CORTES GENERALES (Título III, Artículos 66 al 96)",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "text": "1. Composición y Elección (Artículos 68 y 69)",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "text": "2. Atribuciones de las Cámaras",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "text": "II. EL TRIBUNAL CONSTITUCIONAL (Título IX, Artículos 159 al 165)",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "text": "1. Composición y Designación (Art. 159)",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "text": "2. Atribuciones (Art. 161)",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "text": "III. EL DEFENSOR DEL PUEBLO (Artículo 54)",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "text": "ESQUEMA RESUMEN DE MAYORÍAS PARA MEMORIZAR",
+      "page": 4
+    },
+    {
+      "level": 0,
+      "text": "2. ATRIBUCIONES DE LAS CORTES GENERALES",
+      "page": 5
+    },
+    {
+      "level": 1,
+      "text": "I. Definición y Funciones Genéricas (Artículo 66)",
+      "page": 5
+    },
+    {
+      "level": 1,
+      "text": "II. Atribuciones Compartidas (Cortes Generales)",
+      "page": 5
+    },
+    {
+      "level": 2,
+      "text": "1. Atribuciones en relación con la Corona (Artículos 57, 59, 60, 61, 94)",
+      "page": 5
+    },
+    {
+      "level": 2,
+      "text": "2. Atribuciones Legislativas y de Tratados",
+      "page": 5
+    },
+    {
+      "level": 1,
+      "text": "III. Atribuciones Específicas del Congreso de los Diputados",
+      "page": 5
+    },
+    {
+      "level": 1,
+      "text": "IV. Atribuciones Específicas del Senado",
+      "page": 6
+    },
+    {
+      "level": 2,
+      "text": "1. El “Botón Atómico”: Artículo 155",
+      "page": 6
+    },
+    {
+      "level": 2,
+      "text": "2. Otras funciones territoriales",
+      "page": 6
+    },
+    {
+      "level": 1,
+      "text": "V. Esquema del Procedimiento Legislativo (Relación Congreso-Senado)",
+      "page": 6
+    },
+    {
+      "level": 1,
+      "text": "VI. Resumen de Mayorías para Memorizar",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "text": "3. LA ELECCIÓN DEL SENADO (Análisis del Artículo 69)",
+      "page": 7
+    },
+    {
+      "level": 1,
+      "text": "1. El Sistema Mixto de Composición",
+      "page": 8
+    },
+    {
+      "level": 2,
+      "text": "A. Senadores de elección directa (Vía Provincial e Insular)",
+      "page": 8
+    },
+    {
+      "level": 2,
+      "text": "B. Senadores designados (Vía Autonómica)",
+      "page": 8
+    },
+    {
+      "level": 1,
+      "text": "2. Esquema de Distribución de Escaños (Datos Críticos)",
+      "page": 8
+    },
+    {
+      "level": 1,
+      "text": "3. Duración y Mandato (Artículo 69.6)",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "text": "4. Inelegibilidad e Incompatibilidad (Artículo 70)",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "text": "Resumen Didáctico para el Repaso Final:",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "text": "4. LA ELECCIÓN DEL CONGRESO DE LOS DIPUTADOS (Análisis del Artículo 68)",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "text": "1. Composición y Cifras Clave",
+      "page": 10
+    },
+    {
+      "level": 1,
+      "text": "2. La Circunscripción y el Reparto de Escaños",
+      "page": 10
+    },
+    {
+      "level": 1,
+      "text": "3. El Calendario Electoral (Plazos Críticos)",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "text": "4. Reglas de Incompatibilidad (Artículos 67 y 70)",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "text": "Comparativa Rápida para tu Memoria (Resumen de Oro)",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "text": "5. Atribuciones del Congreso frente al Senado",
+      "page": 12
+    },
+    {
+      "level": 1,
+      "text": "I. LA INICIATIVA LEGISLATIVA (Artículo 87) 1",
+      "page": 12
+    },
+    {
+      "level": 1,
+      "text": "II. TIPOS DE LEYES: ORGÁNICAS VS. ORDINARIAS",
+      "page": 12
+    },
+    {
+      "level": 2,
+      "text": "Tabla Comparativa de Leyes",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "text": "III. EL PROCEDIMIENTO LEGISLATIVO ORDINARIO (Artículo 90)",
+      "page": 13
+    },
+    {
+      "level": 2,
+      "text": "1. Paso por el Congreso",
+      "page": 13
+    },
+    {
+      "level": 2,
+      "text": "2. Paso por el Senado (El plazo de 2 meses)",
+      "page": 13
+    },
+    {
+      "level": 2,
+      "text": "3. La “Última Palabra” del Congreso",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "text": "IV. ESQUEMA DEL SISTEMA DE PESOS Y CONTRAPESOS (Art. 90)",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "text": "V. SANCIÓN, PROMULGACIÓN Y PUBLICACIÓN (Artículo 91)",
+      "page": 14
+    },
+    {
+      "level": 0,
+      "text": "6. Tribunal Constitucional",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "text": "I. Composición del Tribunal Constitucional (Artículo 159)",
+      "page": 15
+    },
+    {
+      "level": 2,
+      "text": "Tabla de Designación de Miembros (Total: 12)",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "text": "II. El Presidente del Tribunal Constitucional (Artículo 160)",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "text": "III. Atribuciones del Tribunal Constitucional (Artículo 161)",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "text": "IV. Legitimación (Artículo 162)",
+      "page": 16
+    },
+    {
+      "level": 2,
+      "text": "Esquema de Legitimación",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "text": "V. La Cuestión de Inconstitucionalidad (Artículo 163)",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "text": "VI. Las Sentencias del Tribunal (Artículo 164)",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "text": "VII. Regulación (Artículo 165)",
+      "page": 17
+    },
+    {
+      "level": 0,
+      "text": "7. El defensor del pueblo",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "text": "I. Concepto y Naturaleza Jurídica (Artículo 54)",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "text": "II. Legitimación ante el Tribunal Constitucional (Artículo 162)",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "text": "III. Inelegibilidad e Incompatibilidad (Artículo 70)",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "text": "IV. Esquema Resumen del Defensor del Pueblo",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "text": "V. Notas Adicionales para el Opositor",
+      "page": 19
+    },
+    {
+      "level": 0,
+      "text": "8. Preguntas de exámenes",
+      "page": 20
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "II.5",
+  "source": "b2_5 - Sistemas gestores de bases de datos.pdf",
+  "levels": [
+    81
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "1. Introducción y alcance del tema",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "2. Conceptos básicos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "3. Evolución de los modelos de datos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "4. Arquitectura ANSI/SPARC e independencia de datos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "5. Arquitectura interna de un SGBD",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "6. Procesamiento y optimización de consultas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "7. Almacenamiento e índices",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "8. Arquitecturas de despliegue",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "9. SGBD relacionales y objeto-relacionales",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "10. Transacciones",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "11. Control de concurrencia",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "12. Recuperación y copias de seguridad",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "13. Bases de datos orientadas a objetos y objetos persistentes",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "14. NoSQL y bases de datos distribuidas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "15. Otras familias: NewSQL, en memoria, series temporales, búsqueda y vectoriales",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "16. Comparativas de familias y productos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "17. Casos de elección justificada",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "18. Ejercicios resueltos",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "19. Cuadro de repaso rápido",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "20. Dudas marcadas",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "21. Preguntas tipo test",
+      "page": null
+    },
+    {
+      "level": 0,
+      "text": "22. Fuentes para contrastar y ampliar",
+      "page": null
+    }
+  ]
+}

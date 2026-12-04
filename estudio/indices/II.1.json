@@ -1,0 +1,797 @@
+{
+  "id": "II.1",
+  "source": "b2_1 - Informática básica.pdf",
+  "levels": [
+    57,
+    73,
+    98,
+    133
+  ],
+  "entries": [
+    {
+      "level": 0,
+      "text": "A. Representación y Comunicación de la Información5",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "I. Sistemas de numeración (binario, octal, hexadecimal)",
+      "page": 5
+    },
+    {
+      "level": 2,
+      "text": "1. UNIDADES DE MEDIDA DE LA INFORMACIÓN",
+      "page": 5
+    },
+    {
+      "level": 3,
+      "text": "1.1. Unidades Básicas y el Bit",
+      "page": 5
+    },
+    {
+      "level": 3,
+      "text": "1.2. Escala de Magnitudes (Del Kilobyte al Yottabyte)",
+      "page": 5
+    },
+    {
+      "level": 3,
+      "text": "1.3. Datos clave para el examen",
+      "page": 6
+    },
+    {
+      "level": 2,
+      "text": "2. SISTEMAS DE NUMERACIÓN",
+      "page": 6
+    },
+    {
+      "level": 3,
+      "text": "2.1. Tabla de equivalencias (Bases 2, 8, 10 y 16)",
+      "page": 6
+    },
+    {
+      "level": 3,
+      "text": "2.2. Conversiones prácticas de examen",
+      "page": 6
+    },
+    {
+      "level": 2,
+      "text": "3. OPERACIONES LÓGICAS Y ARITMÉTICA BINARIA",
+      "page": 7
+    },
+    {
+      "level": 3,
+      "text": "3.1. Puerta XOR (OR Exclusiva)",
+      "page": 7
+    },
+    {
+      "level": 3,
+      "text": "3.2. Complementos (Representación de números negativos)",
+      "page": 7
+    },
+    {
+      "level": 2,
+      "text": "4. ASPECTOS CLAVE PARA EL REPASO FINAL",
+      "page": 7
+    },
+    {
+      "level": 1,
+      "text": "II. Unidades de medida",
+      "page": 7
+    },
+    {
+      "level": 2,
+      "text": "1. DEFINICIÓN Y UNIDAD MÍNIMA: EL BIT",
+      "page": 8
+    },
+    {
+      "level": 2,
+      "text": "2. AGRUPACIONES TÉCNICAS (NIBBLE Y BYTE)",
+      "page": 8
+    },
+    {
+      "level": 2,
+      "text": "3. ESCALA DE MAGNITUDES Y MÚLTIPLOS",
+      "page": 8
+    },
+    {
+      "level": 3,
+      "text": "Tabla de Equivalencias (De KB a YB)",
+      "page": 8
+    },
+    {
+      "level": 3,
+      "text": "Regla Mnemotécnica para la Escala Superior",
+      "page": 9
+    },
+    {
+      "level": 2,
+      "text": "4. DISTINCIÓN BINARIA: LOS “BIBYTES” (IEC 80000-13)",
+      "page": 9
+    },
+    {
+      "level": 2,
+      "text": "5. DATOS CLAVE PARA EL DÍA DEL EXAMEN (ALERTA DE TRIBUNAL)",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "text": "III. Álgebra de Boole",
+      "page": 10
+    },
+    {
+      "level": 2,
+      "text": "1. CONCEPTO Y APLICACIÓN EN LA INFORMÁTICA BÁSICA",
+      "page": 10
+    },
+    {
+      "level": 2,
+      "text": "2. OPERACIONES LÓGICAS FUNDAMENTALES",
+      "page": 10
+    },
+    {
+      "level": 3,
+      "text": "2.1. Puerta NOT (Negación)",
+      "page": 10
+    },
+    {
+      "level": 3,
+      "text": "2.2. Puerta AND (Producto Lógico:∧o *)",
+      "page": 10
+    },
+    {
+      "level": 3,
+      "text": "2.3. Puerta OR (Suma Lógica:∨o +)",
+      "page": 10
+    },
+    {
+      "level": 3,
+      "text": "2.4. Puerta XOR (O Exclusiva:⊕)",
+      "page": 11
+    },
+    {
+      "level": 2,
+      "text": "3. CASOS PRÁCTICOS DE EXAMEN (ALERTA DE TRIBUNAL)",
+      "page": 11
+    },
+    {
+      "level": 2,
+      "text": "4. RELACIÓN CON OTROS CONCEPTOS DE LA ARQUITECTURA",
+      "page": 11
+    },
+    {
+      "level": 2,
+      "text": "5. RESUMEN PARA EL REPASO FINAL",
+      "page": 12
+    },
+    {
+      "level": 1,
+      "text": "IV. Representación interna de los datos 1",
+      "page": 12
+    },
+    {
+      "level": 2,
+      "text": "1. INTRODUCCIÓN A LA REPRESENTACIÓN DIGITAL",
+      "page": 12
+    },
+    {
+      "level": 2,
+      "text": "2. REPRESENTACIÓN DE NÚMEROS ENTEROS: COMPLEMENTO A 2 (Ca2)",
+      "page": 13
+    },
+    {
+      "level": 3,
+      "text": "2.1. Definición y proceso de cálculo",
+      "page": 13
+    },
+    {
+      "level": 3,
+      "text": "2.2. Casos prácticos de examen",
+      "page": 13
+    },
+    {
+      "level": 2,
+      "text": "3. REPRESENTACIÓN DE NÚMEROS REALES: COMA FLOTANTE",
+      "page": 13
+    },
+    {
+      "level": 3,
+      "text": "3.1. Estructura Matemática",
+      "page": 13
+    },
+    {
+      "level": 3,
+      "text": "3.2. Estándar IEEE 754",
+      "page": 13
+    },
+    {
+      "level": 2,
+      "text": "4. RELACIÓN CON LOS TIPOS DE DATOS EN PROGRAMACIÓN",
+      "page": 14
+    },
+    {
+      "level": 2,
+      "text": "5. ALERTAS TÉCNICAS PARA EL EXAMEN (PITFALLS)",
+      "page": 14
+    },
+    {
+      "level": 0,
+      "text": "B. Arquitectura de ordenadores15",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "I. El modelo funcional de Von Neumann y la arquitectura Harvard",
+      "page": 15
+    },
+    {
+      "level": 2,
+      "text": "1. EL MODELO DE VON NEUMANN (ARQUITECTURA PRINCETON)",
+      "page": 15
+    },
+    {
+      "level": 3,
+      "text": "1.1. Conceptos Clave del Modelo",
+      "page": 15
+    },
+    {
+      "level": 3,
+      "text": "1.2. Elementos Funcionales",
+      "page": 15
+    },
+    {
+      "level": 3,
+      "text": "1.3. La Estructura de Buses",
+      "page": 16
+    },
+    {
+      "level": 2,
+      "text": "2. LA ARQUITECTURA HARVARD",
+      "page": 16
+    },
+    {
+      "level": 3,
+      "text": "2.1. Diferencias Técnicas y Ventajas",
+      "page": 16
+    },
+    {
+      "level": 2,
+      "text": "3. FUNCIONAMIENTO INTERNO: CICLO DE INSTRUCCIÓN",
+      "page": 16
+    },
+    {
+      "level": 3,
+      "text": "3.1. Fases de Ejecución:",
+      "page": 17
+    },
+    {
+      "level": 2,
+      "text": "4. ASPECTOS CLAVE PARA EL EXAMEN (ALERTA TAI)",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "text": "II. Taxonomía de Flynn para sistemas paralelo",
+      "page": 17
+    },
+    {
+      "level": 2,
+      "text": "1. CONCEPTO DE LA TAXONOMÍA DE FLYNN",
+      "page": 18
+    },
+    {
+      "level": 2,
+      "text": "2. LAS CUATRO CATEGORÍAS DE FLYNN",
+      "page": 18
+    },
+    {
+      "level": 2,
+      "text": "3. DESARROLLO DE LAS ARQUITECTURAS",
+      "page": 18
+    },
+    {
+      "level": 3,
+      "text": "3.1. SISD (Single Instruction, Single Data)",
+      "page": 18
+    },
+    {
+      "level": 3,
+      "text": "3.2. SIMD (Single Instruction, Multiple Data)",
+      "page": 18
+    },
+    {
+      "level": 3,
+      "text": "3.3. MISD (Multiple Instruction, Single Data)",
+      "page": 19
+    },
+    {
+      "level": 3,
+      "text": "3.4. MIMD (Multiple Instruction, Multiple Data)",
+      "page": 19
+    },
+    {
+      "level": 2,
+      "text": "4. RELACIÓN CON LOS TIPOS DE ORDENADORES",
+      "page": 19
+    },
+    {
+      "level": 2,
+      "text": "5. ALERTAS DE EXAMEN (ALERTA TAI/GSI)",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "text": "III. Evolución de las generaciones de ordenadores",
+      "page": 20
+    },
+    {
+      "level": 2,
+      "text": "TABLA RESUMEN DE LAS GENERACIONES DE ORDENADORES",
+      "page": 20
+    },
+    {
+      "level": 2,
+      "text": "DESARROLLO EXHAUSTIVO DE LAS GENERACIONES",
+      "page": 20
+    },
+    {
+      "level": 3,
+      "text": "1. Primera Generación (1946 – 1954): La era de las válvulas de vacío",
+      "page": 20
+    },
+    {
+      "level": 3,
+      "text": "2. Segunda Generación (1955 – 1964): El Transistor",
+      "page": 21
+    },
+    {
+      "level": 3,
+      "text": "3. Tercera Generación (1965 – 1970): Circuitos Integrados",
+      "page": 21
+    },
+    {
+      "level": 3,
+      "text": "4. Cuarta Generación (1971 – 1981): El Microprocesador",
+      "page": 21
+    },
+    {
+      "level": 3,
+      "text": "5. Quinta Generación (1982 – Actualidad): Inteligencia Artificial",
+      "page": 21
+    },
+    {
+      "level": 2,
+      "text": "ESCALAS DE INTEGRACIÓN (DATOS PARA EL TEST)",
+      "page": 22
+    },
+    {
+      "level": 0,
+      "text": "C. La Unidad Central de Proceso (CPU) y el Microprocesado22",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "I. Componentes internos de la CPU (ALU, UC, Registros fundamentales",
+      "page": 22
+    },
+    {
+      "level": 2,
+      "text": "1. LA UNIDAD DE CONTROL (UC)",
+      "page": 22
+    },
+    {
+      "level": 3,
+      "text": "Componentes de la Unidad de Control:",
+      "page": 22
+    },
+    {
+      "level": 2,
+      "text": "2. LA UNIDAD ARITMÉTICO-LÓGICA (ALU)",
+      "page": 23
+    },
+    {
+      "level": 3,
+      "text": "Elementos fundamentales de la ALU:",
+      "page": 23
+    },
+    {
+      "level": 2,
+      "text": "3. REGISTROS FUNDAMENTALES DEL PROCESADOR",
+      "page": 23
+    },
+    {
+      "level": 2,
+      "text": "4. LOS “FLAGS” O BITS DE CONDICIÓN (DETALLE DE EXAMEN)",
+      "page": 24
+    },
+    {
+      "level": 2,
+      "text": "5. EL CICLO DE INSTRUCCIÓN (FETCH-EXECUTE)",
+      "page": 24
+    },
+    {
+      "level": 2,
+      "text": "6. TIPOS DE ARQUITECTURAS DE CPU (RISC VS CISC)",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "text": "II. Componentes internos de la CPU (ALU, UC, Registros fundamentales",
+      "page": 25
+    },
+    {
+      "level": 2,
+      "text": "1. EL JUEGO DE INSTRUCCIONES (ISC)",
+      "page": 25
+    },
+    {
+      "level": 2,
+      "text": "2. ARQUITECTURA CISC (COMPLEX INSTRUCTION SET COMPUTER)",
+      "page": 25
+    },
+    {
+      "level": 3,
+      "text": "2.1. Características Técnicas de CISC",
+      "page": 25
+    },
+    {
+      "level": 2,
+      "text": "3. ARQUITECTURA RISC (REDUCED INSTRUCTION SET COMPUTER)",
+      "page": 26
+    },
+    {
+      "level": 3,
+      "text": "3.1. Características Técnicas de RISC",
+      "page": 26
+    },
+    {
+      "level": 2,
+      "text": "4. TABLA COMPARATIVA: CISC VS. RISC",
+      "page": 26
+    },
+    {
+      "level": 2,
+      "text": "5. ARQUITECTURAS HÍBRIDAS",
+      "page": 27
+    },
+    {
+      "level": 2,
+      "text": "6. ALERTAS DE EXAMEN (ALERTA DE TRIBUNAL)",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "text": "III. Métricas de rendimiento (MIPS, FLOPS)",
+      "page": 27
+    },
+    {
+      "level": 2,
+      "text": "1. EL RELOJ DEL SISTEMA: LA BASE DEL RENDIMIENTO",
+      "page": 28
+    },
+    {
+      "level": 2,
+      "text": "2. MIPS (MILLONES DE INSTRUCCIONES POR SEGUNDO)",
+      "page": 28
+    },
+    {
+      "level": 2,
+      "text": "3. FLOPS (OPERACIONES EN COMA FLOTANTE POR SEGUNDO)",
+      "page": 28
+    },
+    {
+      "level": 2,
+      "text": "4. MÉTRICAS AVANZADAS: CPI E IPC",
+      "page": 29
+    },
+    {
+      "level": 2,
+      "text": "5. TABLA RESUMEN DE MÉTRICAS Y UNIDADES",
+      "page": 29
+    },
+    {
+      "level": 2,
+      "text": "6. ALERTAS PARA EL DÍA DEL EXAMEN (Cuestiones recurrentes)",
+      "page": 29
+    },
+    {
+      "level": 0,
+      "text": "D. Componentes Internos y Placa Base.30",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "I. El Chipset (Northbridge y Southbridge)",
+      "page": 30
+    },
+    {
+      "level": 2,
+      "text": "1. EL NORTHBRIDGE (Memory Controller Hub - MCH)",
+      "page": 30
+    },
+    {
+      "level": 2,
+      "text": "2. EL SOUTHBRIDGE (I/O Controller Hub - ICH)",
+      "page": 31
+    },
+    {
+      "level": 2,
+      "text": "TABLA COMPARATIVA: NORTHBRIDGE VS. SOUTHBRIDGE",
+      "page": 31
+    },
+    {
+      "level": 2,
+      "text": "ALERTAS DE EXAMEN (Puntos Calientes)",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "text": "II. la BIOS/UEF",
+      "page": 32
+    },
+    {
+      "level": 2,
+      "text": "1. CONCEPTO DE BIOS Y FIRMWARE",
+      "page": 32
+    },
+    {
+      "level": 2,
+      "text": "2. EL PROCESO POST (POWER-ON SELF TEST)",
+      "page": 32
+    },
+    {
+      "level": 3,
+      "text": "Tabla de Códigos de Error (Pitidos del POST)",
+      "page": 33
+    },
+    {
+      "level": 2,
+      "text": "3. LA MEMORIA CMOS Y LA PILA",
+      "page": 33
+    },
+    {
+      "level": 2,
+      "text": "4. SECUENCIA DE ARRANQUE (BOOT SEQUENCE)",
+      "page": 33
+    },
+    {
+      "level": 2,
+      "text": "5. UEFI: EL SUCESOR DE LA BIOS",
+      "page": 34
+    },
+    {
+      "level": 2,
+      "text": "RESUMEN PARA EL REPASO (ALERTA TAI)",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "text": "III. Buses del sistema (PCI, PCIe, SATA)",
+      "page": 34
+    },
+    {
+      "level": 2,
+      "text": "1. CONCEPTO Y CLASIFICACIÓN DE BUSES",
+      "page": 34
+    },
+    {
+      "level": 3,
+      "text": "1.1. Categorías Funcionales del Bus del Sistema",
+      "page": 34
+    },
+    {
+      "level": 2,
+      "text": "2. EL BUS PCI (PERIPHERAL COMPONENT INTERCONNECT)",
+      "page": 35
+    },
+    {
+      "level": 3,
+      "text": "2.1. Características Técnicas",
+      "page": 35
+    },
+    {
+      "level": 2,
+      "text": "3. PCI EXPRESS (PCIe)",
+      "page": 35
+    },
+    {
+      "level": 3,
+      "text": "3.1. Innovaciones respecto al PCI Clásico",
+      "page": 35
+    },
+    {
+      "level": 3,
+      "text": "3.2. Tabla de Rendimiento PCIe (Ancho de banda por línea)",
+      "page": 35
+    },
+    {
+      "level": 2,
+      "text": "4. SATA (SERIAL ATA)",
+      "page": 36
+    },
+    {
+      "level": 3,
+      "text": "4.1. Ventajas sobre el sistema IDE (PATA)",
+      "page": 36
+    },
+    {
+      "level": 3,
+      "text": "4.2. Evolución de Velocidades SATA",
+      "page": 36
+    },
+    {
+      "level": 2,
+      "text": "RESUMEN DIDÁCTICO PARA EL REPASO FINAL (ALERTA EXAMEN TAI)",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "text": "IV. Jerarquía de memoria (Caché, RAM, memorias volátiles y no volátiles)",
+      "page": 37
+    },
+    {
+      "level": 2,
+      "text": "1. CONCEPTO GENERAL DE MEMORIA",
+      "page": 37
+    },
+    {
+      "level": 2,
+      "text": "2. CLASIFICACIÓN POR VOLATILIDAD",
+      "page": 37
+    },
+    {
+      "level": 2,
+      "text": "3. LA JERARQUÍA DE MEMORIA",
+      "page": 37
+    },
+    {
+      "level": 3,
+      "text": "Tabla: Relación de Magnitudes en la Jerarquía",
+      "page": 37
+    },
+    {
+      "level": 3,
+      "text": "3.1. Registros del Procesador",
+      "page": 38
+    },
+    {
+      "level": 3,
+      "text": "3.2. Memoria Caché",
+      "page": 38
+    },
+    {
+      "level": 3,
+      "text": "3.3. Memoria Principal (RAM)",
+      "page": 38
+    },
+    {
+      "level": 3,
+      "text": "3.4. Memoria Secundaria y Auxiliar",
+      "page": 38
+    },
+    {
+      "level": 2,
+      "text": "4. MEMORIAS DEL SISTEMA Y LA PLACA BASE (ROM/BIOS)",
+      "page": 38
+    },
+    {
+      "level": 2,
+      "text": "5. ALERTAS PARA EL EXAMEN (ALERTA TAI)",
+      "page": 39
+    },
+    {
+      "level": 0,
+      "text": "F. Preguntas39",
+      "page": null
+    },
+    {
+      "level": 2,
+      "text": "Representación y Comunicación de la Información (Bases y Unidades)",
+      "page": 39
+    },
+    {
+      "level": 2,
+      "text": "Arquitectura de Ordenadores (Modelo Von Neumann y CPU)",
+      "page": 40
+    },
+    {
+      "level": 2,
+      "text": "Componentes Internos, Memorias y Buses",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "text": "ANEXO - Preguntas",
+      "page": 42
+    },
+    {
+      "level": 0,
+      "text": "G. Anexo - Planificación del tema45",
+      "page": null
+    },
+    {
+      "level": 1,
+      "text": "1. Introducción",
+      "page": 45
+    },
+    {
+      "level": 2,
+      "text": "Programa de Preparación: Bloque 2, Punto 1",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "text": "Introducción al Tema: El Sistema de Información",
+      "page": 46
+    },
+    {
+      "level": 2,
+      "text": "Plan de tema",
+      "page": 46
+    },
+    {
+      "level": 2,
+      "text": "Fase 1: Representación y Comunicación de la Información",
+      "page": 46
+    },
+    {
+      "level": 3,
+      "text": "Sistemas de Numeración y Conversión",
+      "page": 46
+    },
+    {
+      "level": 3,
+      "text": "Unidades de Medida de la Información",
+      "page": 47
+    },
+    {
+      "level": 3,
+      "text": "Álgebra de Boole y Operaciones Lógicas",
+      "page": 47
+    },
+    {
+      "level": 2,
+      "text": "Fase 2: Arquitectura de Ordenadores",
+      "page": 47
+    },
+    {
+      "level": 3,
+      "text": "El Modelo de Von Neumann",
+      "page": 47
+    },
+    {
+      "level": 3,
+      "text": "Arquitectura Harvard",
+      "page": 48
+    },
+    {
+      "level": 3,
+      "text": "Taxonomía de Flynn",
+      "page": 48
+    },
+    {
+      "level": 2,
+      "text": "Fase 3: La Unidad Central de Proceso (CPU)",
+      "page": 48
+    },
+    {
+      "level": 3,
+      "text": "Registros Críticos (Suelen caer en examen):",
+      "page": 48
+    },
+    {
+      "level": 2,
+      "text": "Fase 4: Componentes Internos y Placa Base",
+      "page": 48
+    },
+    {
+      "level": 3,
+      "text": "La Placa Base (Motherboard)",
+      "page": 48
+    },
+    {
+      "level": 3,
+      "text": "Jerarquía de Memorias",
+      "page": 49
+    }
+  ]
+}
