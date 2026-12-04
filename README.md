@@ -26,7 +26,7 @@ Puedes probar también con \`node scripts/servidor.cjs\` en \`http://127.0.0.1:4
 
 ## Criterios de importación
 
-El banco suma 3.609 preguntas. 3.190 proceden de 31 baterías de los apuntes. El resto corresponde al banco anterior, incluidas 77 referencias a preguntas del INAP. En las referencias del INAP conservamos A–D para leerlas en el cuadernillo indicado. Las marcas «OR» de los apuntes se conservan como metadato de origen. La etiqueta de examen oficial se reserva para las referencias verificadas del banco anterior.
+El banco suma 3.609 preguntas. 3.190 proceden de 31 baterías de los apuntes. El resto corresponde al banco anterior, incluidas 77 referencias a preguntas del INAP. Las 77 referencias del INAP (cuadernillos TAI libre 2023 y 2024, primera parte) incluyen ya el enunciado y las cuatro opciones transcritos del cuadernillo oficial; la clave es la de la plantilla. Las marcas «OR» de los apuntes se conservan como metadato de origen. La etiqueta de examen oficial se reserva para las referencias verificadas del banco anterior.
 
 Se importaron preguntas con cuatro opciones diferenciadas y clave recuperable. Se descartaron enunciados duplicados en el mismo tema, preguntas incompletas y el anexo de III.2 cuyo solucionario corresponde a periféricos. Los ejercicios abiertos quedan fuera del corrector. Las soluciones con indicación «Plantilla del temario» conservan la clave de esos materiales y requieren contraste individual antes de tomarlas como respuestas oficiales.
 
