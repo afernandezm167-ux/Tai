@@ -413,17 +413,15 @@ function sessionView() {
 function resultView(s) {
   const questions=taggedQuestions(s);
   const sections=[...new Set(questions.map(q=>q.section))];
-  const sectionsHTML=sections.map(name=>{
-    const info=getCount(questions.filter(q=>q.section===name),s.answers);
-    return '<section class="panel inset"><h2>'+name+'</h2><div class="metric-layout">'+[[info.correct,"Aciertos"],[info.wrong,"Errores"],[info.blank,"Blancos"],[scores.format(info.net),"Puntuación directa"]].map(([n,label])=>'<div class="metric"><strong>'+n+'</strong>'+label+'</div>').join("")+'</div></section>';
-  }).join("");
+  const metrics=(name,info)=>'<section class="panel inset"><h2>'+name+'</h2><div class="metric-layout">'+[[info.correct,"Aciertos"],[info.wrong,"Errores"],[info.blank,"Blancos"],[scores.format(info.net)+" / "+info.total,"Puntuación directa"],[scores.format(Math.max(0,info.net)/info.total*10),"Nota sobre 10"]].map(([n,label])=>'<div class="metric"><strong>'+n+'</strong>'+label+'</div>').join("")+'</div></section>';
+  const sectionsHTML=(sections.length>1?metrics("Total del test",getCount(questions,s.answers)):"")+sections.map(name=>metrics(name,getCount(questions.filter(q=>q.section===name),s.answers))).join("");
   const answerKey=(q,i)=>"ABCD"[i]+" · "+esc(q.options[i]);
   const review=questions.map((q,i)=>{
     const choice=s.answers[i];
     const verdict=choice===undefined?"En blanco":choice===q.answer?"Acierto":"Error";
     return '<details '+(verdict==="Error"?"open":"")+'><summary><strong class="'+(verdict==="Acierto"?"correct":verdict==="Error"?"incorrect":"")+'">'+verdict+'</strong> · '+(i+1)+'. '+esc(q.prompt)+(q.type==="official"?" · "+q.year:"")+'</summary><p>Tu respuesta: '+(choice===undefined?"En blanco":answerKey(q,choice))+'<br>Solución: '+answerKey(q,q.answer)+'</p><p>'+esc(q.explanation)+'</p>'+studyQuestionSource(q)+(q.type==="official"?officialLinks(q)+'<p>'+external(q.keyLink,"Ver plantilla")+'</p>':q.reference?'<p>'+external(q.reference,"Consultar la fuente del tema")+'</p>':"")+'</details>';
   }).join("");
-  return heading("Corrección",esc(s.title)+(s.timed?" · Tiempo agotado":""))+'<div class="stack">'+sectionsHTML+'</div><p class="subtle results-note">Aciertos − errores ÷ 3. La puntuación directa de esta práctica no se transforma en calificación oficial.</p><div class="panel inset review"><h2>Revisión de preguntas</h2>'+review+'</div><div class="actions topic-tools"><a href="#test" class="button">Preparar otro test</a><a href="#mesa" class="button secondary">Volver a mi mesa</a></div>';
+  return heading("Corrección",esc(s.title)+(s.timed?" · Tiempo agotado":""))+'<div class="stack">'+sectionsHTML+'</div><p class="subtle results-note">Puntuación directa = aciertos − errores ÷ 3, sobre el número de preguntas que muestra cada bloque. La nota sobre 10 es solo orientativa (puntuación directa ÷ preguntas × 10); la calificación oficial depende de los baremos que fije el tribunal.</p><div class="panel inset review"><h2>Revisión de preguntas</h2>'+review+'</div><div class="actions topic-tools"><a href="#test" class="button">Preparar otro test</a><a href="#mesa" class="button secondary">Volver a mi mesa</a></div>';
 }
 const asClock = n => String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0");
 const pomodoroSeconds = p => p.end?Math.max(0,Math.ceil((p.end-Date.now())/1000)):p.left;
