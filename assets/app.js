@@ -164,15 +164,15 @@ function topicView(t) {
   const noteHTML=notes.length?'<section class="panel inset source-notes"><h2>Notas de revisión</h2>'+notes.map(([title,text,url])=>'<h3>'+esc(title)+'</h3><p>'+esc(text)+' '+external(url,"Consultar la fuente")+'</p>').join("")+'</section>':"";
   const supplement=t.id==="I.8"?'<section class="panel inset"><h2>Lectura adicional sobre el ENS</h2>'+readingHTML("I.8-ENS")+'</section>':"";
   return '<nav class="breadcrumb" aria-label="Ruta del temario"><a href="#temario">Temario</a><span aria-hidden="true"> / </span><a href="#temario/bloque-'+block+'">Bloque '+block+'</a></nav>'+
-    heading(t.id+' · '+esc(t.title),esc(blocks[block]))+
-    '<div class="stack"><section class="panel inset prose topic-summary"><h2>Resumen para el repaso</h2><p>'+esc(t.notes)+'</p><dl>'+t.concepts.map(([title,meaning])=>'<dt>'+esc(title)+'</dt><dd>'+esc(meaning)+'</dd>').join("")+'</dl><div class="actions topic-tools">'+
+    '<article class="topic-document"><header class="heading topic-heading"><p class="topic-reference">'+esc(t.id)+' · '+esc(blocks[block])+'</p><h1>'+esc(t.title)+'</h1></header>'+
+    '<div class="stack"><section class="panel inset prose topic-summary"><h2>Resumen para el repaso</h2><div class="topic-intro">'+t.notes.split("\n\n").map(p=>'<p>'+esc(p)+'</p>').join("")+'</div><h3>Conceptos clave</h3><dl class="topic-glossary">'+t.concepts.map(([title,meaning])=>'<div><dt>'+esc(title)+'</dt><dd>'+esc(meaning)+'</dd></div>').join("")+'</dl><div class="actions topic-tools">'+
     button(progress.topics[t.id]?"✓ Tema repasado":"Marcar como repasado","mark-topic",'data-id="'+t.id+'" aria-pressed="'+!!progress.topics[t.id]+'"')+
     button("Test de este tema","topic-test",'class="secondary" data-id="'+t.id+'"')+
     button("Ver flashcards","topic-flash",'class="secondary" data-id="'+t.id+'"')+
     button("Descargar apunte .md","topic-md",'class="secondary" data-id="'+t.id+'"')+'</div></section>'+noteHTML+
     '<section class="panel inset reading"><h2>Temario desarrollado</h2>'+readingHTML(t.id)+'</section>'+supplement+
     '<div class="actions">'+links.map(x=>'<a class="button secondary" href="#temario/'+x.id+'">'+esc(x.id+" · "+x.title)+'</a>').join("")+'</div>'+
-    '<p class="subtle">'+external(sources.boe,"Alcance oficial del Anexo V")+' · '+external(sources.og,"Apuntes y práctica complementarios")+'</p></div>';
+    '<p class="subtle">'+external(sources.boe,"Alcance oficial del Anexo V")+' · '+external(sources.og,"Apuntes y práctica complementarios")+'</p></div></article>';
 }
 const lessons = new Map();
 const lessonPending = new Set();
@@ -209,7 +209,11 @@ function readingHTML(id) {
     '<div class="exercise-head"><p class="badge">Página de origen '+chapter.page+' · Apartado '+(selected+1)+' de '+reading.length+'</p>'+
     '<div class="actions">'+button("Anterior","read-prev",'class="secondary" data-id="'+id+'" '+(selected<1?"disabled":""))+
     button("Siguiente","read-next",'class="secondary" data-id="'+id+'" '+(selected===reading.length-1?"disabled":""))+'</div></div>'+
-    '<div class="prose reading-text">'+chapter.text.split("\n\n").map(p=>'<p>'+esc(p)+'</p>').join("")+'</div></div></div>';
+    '<div class="prose reading-text">'+readingTextHTML(chapter.text)+'</div></div></div>';
+}
+function readingTextHTML(text) {
+  try { return TAI_FORMAT.render(text, esc); }
+  catch { return text.split(/\r?\n\s*\r?\n/).map(p=>p.trim()).filter(Boolean).map(p=>'<p>'+esc(p)+'</p>').join(""); }
 }
 function lessonResults(id){
   const q=normalize(lessonQuery[id]||"");

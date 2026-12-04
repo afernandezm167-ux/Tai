@@ -1,6 +1,6 @@
 # Mesa TAI
 
-Mesa de estudio para Técnicos Auxiliares de Informática de la Administración del Estado (TAI, ingreso libre). Interfaz de cuaderno con fondo c?lido y acentos en azul tinta.
+Mesa de estudio para Técnicos Auxiliares de Informática de la Administración del Estado (TAI, ingreso libre). Interfaz de cuaderno con fondo cálido y acentos en azul tinta.
 
 ## Abrir en GitHub Pages
 
@@ -41,3 +41,9 @@ node scripts/validar.cjs
 ```
 
 El comando comprueba cobertura, preguntas, claves, referencias y tamaño de los supuestos. Funciona con Node.js y sin instalar paquetes.
+
+## Formato de los apuntes
+
+- Tipografía: Literata (SIL OFL, en `assets/fonts`), la alternativa libre más cercana a Bookerly, la fuente de los PDF. Si Bookerly está instalada en el equipo, se usa primero.
+- `assets/formato.js` convierte el texto de cada página en títulos, listas anidadas, definiciones en negrita, recuadros de «focos de examen» y esquemas.
+- `node scripts/limpiar-apuntes.cjs` corrige restos de la extracción del PDF («MT A», espacios antes de la puntuación, árboles partidos). Es idempotente; después ejecuta `node scripts/preparar-local.cjs`.
