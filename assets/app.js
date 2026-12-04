@@ -43,6 +43,19 @@ function readProgress() {
   catch { storageWorks = false; return defaultProgress(); }
 }
 let progress = readProgress();
+// Las sesiones guardadas antes de añadir los enunciados oficiales conservan el marcador; se rellenan con el texto actual.
+function refreshStaleOfficial(pool) {
+  const s = progress.session;
+  if (!s) return false;
+  const byId = new Map(pool.filter(q=>q.type==="official"&&!/^Primera parte, /.test(q.prompt)).map(q=>[q.id,q]));
+  let changed = false;
+  for (const q of s.questions) {
+    const fresh = q.type==="official"&&/^Primera parte, /.test(q.prompt)?byId.get(q.id):null;
+    if (fresh) { q.prompt = fresh.prompt; q.options = fresh.options.slice(); changed = true; }
+  }
+  return changed;
+}
+if (refreshStaleOfficial([...past.theory,...[...cases,...past.cases].flatMap(c=>c.questions)])) save();
 function save() {
   try { localStorage.setItem(storageKey,JSON.stringify(progress)); storageWorks = true; }
   catch { storageWorks = false; }
@@ -86,6 +99,7 @@ readStudyData("preguntas", "estudio/preguntas.json").then(data=>{
   if (!Array.isArray(data.preguntas) || !data.preguntas.every(responseIsValid)) throw Error("Banco no válido");
   bank = data.preguntas;
   bankStatus = "ready";
+  if (refreshStaleOfficial(bank)) save();
 }).catch(()=>{bankStatus="error";}).finally(()=>{
   if (["test","simulacros","mesa"].includes(route()[0])) render(false);
 });
