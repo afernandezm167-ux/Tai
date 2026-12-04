@@ -47,3 +47,7 @@ El comando comprueba cobertura, preguntas, claves, referencias y tamaño de los 
 - Tipografía: Literata (SIL OFL, en `assets/fonts`), la alternativa libre más cercana a Bookerly, la fuente de los PDF. Si Bookerly está instalada en el equipo, se usa primero.
 - `assets/formato.js` convierte el texto de cada página en títulos, listas anidadas, definiciones en negrita, recuadros de «focos de examen» y esquemas.
 - `node scripts/limpiar-apuntes.cjs` corrige restos de la extracción del PDF («MT A», espacios antes de la puntuación, árboles partidos). Es idempotente; después ejecuta `node scripts/preparar-local.cjs`.
+
+## Tema visual
+
+`assets/tema.css` aplica el estilo neobrutalista («E» del lienzo «Mesa TAI — rediseños»): cabecera superior, bordes negros, sombras duras y colores planos, con Archivo e Inter locales (`assets/fonts`). Los apuntes largos mantienen Literata. Para volver al aspecto anterior, quita el `<link>` de `tema.css` en `index.html`.
